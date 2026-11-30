@@ -46,5 +46,8 @@ ElementTree(rss).write(
     encoding="utf-8",
     xml_declaration=True
 )
+print("Items found:", count)
 
+with open("debug.html", "w", encoding="utf-8") as f:
+    f.write(response.text)
 print("Feed updated")
