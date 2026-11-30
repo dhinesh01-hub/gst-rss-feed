@@ -3,10 +3,13 @@ from bs4 import BeautifulSoup
 from xml.etree.ElementTree import Element, SubElement, ElementTree
 
 URL = "https://services.gst.gov.in/services/advisory/advisoryandreleases"
+
+response = requests.get(URL, timeout=30)
+
 print(response.url)
 print(response.status_code)
 print(response.text[:1000])
-response = requests.get(URL, timeout=30)
+
 response.raise_for_status()
 
 soup = BeautifulSoup(response.text, "html.parser")
