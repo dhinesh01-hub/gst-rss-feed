@@ -89,10 +89,11 @@ for data in captured.values():
             link = pick(rec, LINK_KEYS)
             if link.startswith("/"):
                 link = BASE + link
-                        if not link and pick(rec, ID_KEYS).isdigit():
-                link = "https://www.gst.gov.in/newsandupdates/read/" + pick(rec, ID_KEYS)
+            rec_id = pick(rec, ID_KEYS)
+            if not link and rec_id.isdigit():
+                link = "https://www.gst.gov.in/newsandupdates/read/" + rec_id
             link = link or PAGE
-            guid = pick(rec, ID_KEYS) or (link + "#" + title)
+            guid = rec_id or (link + "#" + title)
             if guid in seen:
                 continue
             seen.add(guid)
@@ -103,12 +104,13 @@ for data in captured.values():
             })
 
 items.sort(key=lambda x: x["date"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
+
 for data in captured.values():
     for lst in find_lists(data):
         print("Fields:", list(lst[0].keys()))
         print("First record:", {k: v for k, v in lst[0].items() if k != "content"})
-print("Items found:", len(items))
 
+print("Items found:", len(items))
 if not items:
     print("ERROR: no items found, keeping the existing feed.xml")
     sys.exit(1)
