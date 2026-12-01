@@ -43,7 +43,7 @@ for url, data in captured.items():
 
 TITLE_KEYS = ("title", "subject", "name", "heading", "advisorytitle")
 DATE_KEYS  = ("date", "pubdate", "updateddate", "releasedate", "advisorydate", "createddate")
-LINK_KEYS  = ("url", "link", "path", "href", "pdfurl", "filepath")
+LINK_KEYS = ("linkurl", "url", "link", "path", "href", "pdfurl", "filepath")
 DESC_KEYS  = ("description", "desc", "content", "summary", "details")
 ID_KEYS    = ("id", "advisoryid", "code", "newsid")
 
@@ -72,7 +72,7 @@ def parse_date(s):
     if s.isdigit() and len(s) >= 12:                      # epoch milliseconds
         return datetime.fromtimestamp(int(s) / 1000, tz=timezone.utc)
     for f in ("%Y-%m-%dT%H:%M:%S.%fZ", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d",
-              "%d/%m/%Y", "%d-%m-%Y", "%d %b %Y", "%d-%b-%Y", "%b %d, %Y", "%d %B %Y"):
+             "%m/%d/%Y", "%d/%m/%Y", "%d-%m-%Y", "%d %b %Y", "%d-%b-%Y", "%b %d, %Y", "%d %B %Y"):
         try:
             return datetime.strptime(s.strip(), f).replace(tzinfo=timezone.utc)
         except ValueError:
