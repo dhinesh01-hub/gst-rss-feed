@@ -1,2 +1,1001 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>GST Advisories &amp; Releases</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><description>Auto-generated GST advisory feed</description></channel></rss>
+<rss version="2.0"><channel><title>GST Advisories &amp; Releases</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><description>Auto-generated GST advisories, releases and news</description><item><title>Pre-deposit Percentage in the GST Portal</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>656</guid><description>
+&lt;p&gt;While filing an appeal in Form APL-01 on the GST portal, the pre-deposit percentage is auto-populated as 10% in accordance with Section 107(6) of the CGST Act, 2017, and was previously non-editable. Due to this restriction, taxpayers faced difficulties in cases where the pre-deposit had already been made through other means or where the demand amount was incorrectly reflected under the appropriate head.&lt;/p&gt;
+
+&lt;p&gt;To address these issues, GSTN has now made the pre-deposit field editable at the time of filing the appeal, from April 6th, 2026. This allows taxpayers to modify the pre-deposit percentage as applicable to their specific case and calculate and pay the required amount accordingly while submitting the appeal. The appellate authority will subsequently verify the correctness of the pre-deposit amount and the mode of payment during the adjudication of the appeal.&lt;/p&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Sun, 04 Oct 2026 00:00:00 +0000</pubDate></item><item><title>Recommendations of the 57th GST Council Meeting – Key Reforms</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>675</guid><description>&lt;p&gt;The GST Council, in its 57th meeting held on 8 October 2026, recommended a series of reforms to simplify GST compliance, streamline registration and return filing, expedite refunds, and improve the flow of Input Tax Credit (ITC). Key recommendations include the removal of arrest provisions under GST, raising the prosecution threshold from &amp;#8377;1 crore to &amp;#8377;5 crore, reducing the maximum general penalty from &amp;#8377;25,000 to &amp;#8377;10,000 simplifying GST registration for small e-commerce sellers, and facilitating the movement of goods across States. The Council also recommended various clarifications and changes relating to GST rates on goods and services, exports, and relief measures for small taxpayers. These recommendations aim to promote ease of doing business, enhance transparency, and reduce the compliance burden on taxpayers. The recommendations will be implemented through the relevant notifications, circulars, and legislative amendments.&lt;/p&gt;
+&lt;p&gt;Click here to view the details:&lt;a href="https://tutorial.gst.gov.in/downloads/news/press_release.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/press_release.pdf&lt;/a&gt;&lt;/p&gt;
+
+
+
+Thanking you ,&lt;br&gt;
+Team GSTN&lt;br&gt;&lt;br&gt;
+&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Press Information Bureau (PIB), Ministry of Finance - Published on 8 October 2026.&lt;/p&gt;</description><pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate></item><item><title>Enabling Filing of Appeals in Cases Involving NIL or Zero Demand Amount – reg.</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>671</guid><description>
+
+&lt;p&gt;In cases where a dispute regarding liability exists but the demand amount is reflected as "NIL" or "Zero" in the demand order, and payment has been made by the taxpayer prior to the issuance of the demand order, the previous validation restricting the filing of an appeal against such demand orders has been removed from the GST Portal. Accordingly, taxpayers are now enabled to file an appeal in Form GST APL-01 against demand orders reflecting a NIL or Zero demand amount.&lt;/p&gt;
+
+&lt;p&gt;Taxpayers facing the above issue may now file an appeal in Form GST APL-01 against such demand orders.&lt;/p&gt;
+
+&lt;p&gt;In case of any query or difficulty while filing the appeal, taxpayers may raise a ticket with the GST Helpdesk for assistance.&lt;/p&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate></item><item><title>Revision in E-Way Bill and Consolidated E-Way Bill Numbering Formats w.e.f. 1 January 2027</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>687</guid><description>
+&lt;p&gt;It is hereby informed that, in view of the substantial volume of E-Way Bills generated, the existing numbering capacity is expected to be exhausted. Accordingly, the following revisions in the numbering formats are proposed with effect from 1 January 2027&lt;/p&gt;
+ 
+&lt;table border="1" cellpadding="5" cellspacing="0"&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Document Type&lt;/th&gt;
+&lt;th&gt;Existing Format&lt;/th&gt;
+&lt;th&gt;Proposed Format&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;E-Way Bill Number&lt;/td&gt;
+&lt;td&gt;12 digits&lt;/td&gt;
+&lt;td&gt;14 digits&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Consolidated E-Way Bill Number&lt;/td&gt;
+&lt;td&gt;10 digits&lt;/td&gt;
+&lt;td&gt;11 digits&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+ 
+&lt;p&gt;All stakeholders, including taxpayers, GSPs, ERP/software providers and API integrators, are advised to make necessary modifications to their applications, APIs, database schemas and validation rules to accommodate the revised numbering formats.&lt;/p&gt;
+ 
+&lt;p&gt;The changes will be released in the Sandbox environment shortly for testing, and the relevant details will be published on the E-Way Bill Portal.
+&lt;b&gt;Stakeholders are requested to ensure system readiness well before 1 January 2027&lt;/b&gt; to facilitate a seamless transition and avoid any disruption to E-Way Bill-related operations.&lt;/p&gt;
+ 
+
+
+Thanking you, &lt;br&gt;
+Team GSTN</description><pubDate>Sat, 11 Apr 2026 00:00:00 +0000</pubDate></item><item><title>Advisory on Filing Opt-In Declaration for Specified Premises, 2025</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>645</guid><description>
+ 
+&lt;p&gt;Dear Taxpayers,&lt;/p&gt;
+ 
+&lt;p&gt;The relevant declarations issued vide Notification No. 05/2025 – Central Tax (Rate), dated 16th January 2025, are now made available electronically on the GST Portal. These declarations may be opted for and filed by persons who are applying for registration or are already registered and supplying hotel accommodation services by declaring the premises as “specified premises”.&lt;/p&gt;
+ 
+&lt;p&gt;Kindly take note of the following key points:&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;1. Who may opt and file the declaration&lt;/b&gt;
+&lt;ul&gt; •	Regular taxpayers (active and suspended) supplying hotel accommodation service who want to declare their premises to be a "specified premises"&lt;/ul&gt; 
+&lt;ul&gt; •	Applicants for new GST registration who want to declare their premises to be a “Specified Premises” &lt;/ul&gt; 
+The facility is not applicable to composition taxpayers, TDS/TCS taxpayers, SEZ units/developers, casual taxpayers, or cancelled registrations.
+&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;2. Types of Declarations&lt;/b&gt;
+&lt;p&gt;The following declarations are made available on the portal:&lt;/p&gt;
+&lt;ul&gt;1.	Annexure VII: Opt-In Declaration for Registered Person
+– For existing registered taxpayers opting to declare premises as specified premises for a succeeding financial year.&lt;/ul&gt;
+&lt;ul&gt;2.	Annexure VIII: Opt-In Declaration for Person Applying for Registration
+– For persons applying for new registration, to declare premises as specified premises from the effective date of registration.&lt;/ul&gt;
+&lt;p&gt;(Annexure IX – Opt-Out Declaration will be made available separately in due course of time.)&lt;/p&gt;&lt;/p&gt;
+ 
+ 
+&lt;p&gt;&lt;b&gt;3. Timeline for Filing Declarations&lt;/b&gt;
+&lt;p&gt;(A) Existing Registered Taxpayers – Annexure VII&lt;/p&gt;
+&lt;ul&gt;•	Can be filed for the subsequent financial year during the specified window: 1st January to 31st March of the preceding financial year.&lt;/ul&gt;
+&lt;ul&gt;•	For FY 2026-27, Annexure VII can be filed from 01.01.2026 to 31.03.2026.&lt;/ul&gt;
+&lt;p&gt;(B) New Registration Applicants – Annexure VIII&lt;/p&gt;
+&lt;ul&gt;•	Can be filed within 15 days from the date of generation of ARN of the registration application.&lt;/ul&gt;
+&lt;ul&gt;•	Filing is allowed irrespective of whether GSTIN has been allotted, provided the application is not rejected.&lt;/ul&gt;
+&lt;ul&gt;•	After the lapse of 15 days, the opt-in declaration can be filed only when the window for Annexure VII is available, i.e., 1st January to 31st March.&lt;/ul&gt;
+&lt;ul&gt;•	Taxpayers will not be able to file Annexure VIII if the registration application is rejected, irrespective of the fact that the 15 days have lapsed or not.&lt;/ul&gt;&lt;/p&gt;
+ 
+ 
+&lt;p&gt;&lt;b&gt;4. How to File the Declaration on GST Portal&lt;/b&gt;
+&lt;ul&gt; 1.	Log in to the GST Portal&lt;/ul&gt; 
+&lt;ul&gt; 2.	Navigate to: Services -&gt; Registration -&gt; Declaration for Specified Premises&lt;/ul&gt; 
+&lt;ul&gt; 3.	Select the appropriate option:
+&lt;ul&gt;o	Opt-In Declaration for Specified Premises, or&lt;/ul&gt;
+&lt;ul&gt;o	Download Annexure Filed&lt;/ul&gt;&lt;/ul&gt;
+ 
+&lt;ul&gt; 4.	Select eligible premises, fill in the declaration, and submit using EVC.&lt;/ul&gt;
+&lt;p&gt;On successful submission, an ARN will be generated.&lt;/p&gt;
+&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;5. Important Points to Note&lt;/b&gt;
+&lt;ul&gt;•	A maximum of 10 premises can be selected in one declaration. Additional declarations may be filed for remaining premises, if any. However, separate PDFs with reference numbers will be generated for each premise. &lt;/ul&gt;
+&lt;ul&gt; •	If any premises are left for opt-in, the taxpayer may again file Annexure VII for that premise for the same financial year during the eligible window period.&lt;/ul&gt;
+&lt;ul&gt; •	Suspended taxpayers are allowed to file the declaration. However, cancelled taxpayers are barred from filing such declarations.&lt;/ul&gt;
+&lt;ul&gt;•	The option exercised will continue for subsequent financial years unless an opt-out declaration (Annexure IX) is filed within the prescribed time. &lt;/ul&gt;&lt;/p&gt;
+ 
+ 
+&lt;p&gt;&lt;b&gt;6. Downloading of Filed Declarations&lt;/b&gt;
+&lt;ul&gt;•	Filed Annexures (VII / VIII) can be downloaded from:
+Services -&gt; Registration -&gt;Declaration for Specified Premises -&gt; Download &lt;/ul&gt;
+&lt;ul&gt;•	Separate reference numbers are generated for each declared premise.&lt;/ul&gt;&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;7. Email and SMS Intimation&lt;/b&gt;
+ 
+&lt;ul&gt;•	Confirmation via email and SMS will be sent to all authorised signatories upon successful filing of the declaration. &lt;/ul&gt;&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;Note:&lt;/b&gt;
+ 
+&lt;ul&gt;1.	For the first year, i.e., FY 2025–26, these declarations were filed manually with the jurisdictional authority. However, since an online filing facility has now been made available, it is requested that such taxpayers shall file Annexure VII for the specified premises again electronically for &lt;b&gt;FY 2026–27&lt;/b&gt; from 1st January 2026 to 31st March 2026.&lt;/ul&gt;
+&lt;ul&gt;2.	Declaring specified premises for the first time:
+Such taxpayers are required to file Annexure VII for&lt;b&gt; FY 2026-27&lt;/b&gt; from 1st January 2026 to 31st March 2026.
+&lt;/ul&gt;&lt;/p&gt;
+ 
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate></item><item><title>Subject: Difficulty in filing appeals on the GST portal in cases where adjudication orders reflect "NIL" demand due to prior voluntary payment – reg.</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>655</guid><description>
+
+&lt;p&gt;&lt;b&gt;1. Introduction&lt;/b&gt;&lt;/p&gt;
+
+&lt;ul&gt;It has come to the notice of GSTN that certain taxpayers are facing difficulties in filing appeals on the GST portal against demand orders wherein the demand amount is reflected as "NIL," despite the existence of a dispute regarding tax liability.&lt;/ul&gt;
+
+&lt;ul&gt;This situation generally arises in cases where the taxpayer has made payment of tax, interest, or penalty (fully or partially) at the stage of issuance of the Show Cause Notice (SCN), without admitting the liability, and the adjudicating authority has subsequently issued a demand order treating such payment as full discharge of the demand without explicitly determining and recording the liability.&lt;/ul&gt;
+
+&lt;p&gt;&lt;b&gt;2. System Behaviour on GST Portal (Demand and Collection Register – DCR)&lt;/b&gt;&lt;/p&gt;
+
+&lt;ul&gt;When a demand order is issued by the tax officer, the GST portal creates a Demand ID in the Demand and Collection Register (DCR), also known as the liability ledger.&lt;/ul&gt;
+
+&lt;ul&gt;In cases where the tax officer issues a demand order with a NIL amount, an entry is created with zero value, indicating that there is no outstanding liability. When the taxpayer attempts to file an appeal application (APL-01) against such a demand order, the portal restricts the filing of the appeal and may display an error such as: "Disputed amount cannot be more than demand amount itself."&lt;/ul&gt;
+
+&lt;ul&gt;Since no liability is reported by the tax officer on the GST portal, the system blocks the taxpayer from filing an appeal.&lt;/ul&gt;
+
+&lt;p&gt;&lt;b&gt;3. Nature of Issue:&lt;/b&gt;&lt;/p&gt;
+
+&lt;p&gt;It is clarified that:&lt;/p&gt;
+
+&lt;ul&gt;• Payment made during the SCN stage, without explicit admission of liability, does not amount to acceptance of the demand.&lt;/ul&gt;
+
+&lt;ul&gt;• In such cases, the taxpayer retains the right to contest the liability and file an appeal under Section 107 of the Central Goods and Services Tax Act, 2017.&lt;/ul&gt;
+
+&lt;p&gt;However, where the adjudication order incorrectly reflects a "NIL" demand, the taxpayer is unable to exercise this statutory right due to the NIL demand reflected in the system.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;4. Alternate solution:&lt;/b&gt;&lt;/p&gt;
+
+&lt;ul&gt;In cases where a dispute regarding liability exists but is not captured by the department in the demand order, and payment has been made prior to the issuance of the demand order, the taxpayer is advised to approach the adjudicating authority for issuance of a rectification order.&lt;/ul&gt;
+
+&lt;ul&gt;The taxpayer may file such rectification requests using the option available on the GST portal. Upon receipt of the rectification order reflecting the correct demand amount, the taxpayer may proceed to file an appeal on the GST portal within the prescribed time limits.&lt;/ul&gt;
+
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Wed, 04 Mar 2026 00:00:00 +0000</pubDate></item><item><title>Advisory on Key Changes in the GST Registration Amendment Process</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>686</guid><description>
+&lt;p&gt;Vide Notification No. 05/2026-Central Tax Dated:26.10.2026, Rule 21 of Central Goods and Services Tax Rules, 2017, the provisions relating to amendment of registration under Rule 19 of the CGST Rules, 2017 have been substituted. The corresponding changes have been implemented on the GST portal.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;1. Amendment of Principal Place of Business &lt;/b&gt;&lt;/p&gt;
+
+&lt;ul&gt;&lt;li&gt;In case of amendment relating to the Principal Place of Business (PPOB), the application will continue to be examined by the Proper Officer in accordance with Rule 19 of Central Goods and Services Tax Rules, 2017.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;&lt;b&gt;2. Amendment of other registration particulars&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;For any other changes such as changes relating to the legal name of the business and addition, deletion or retirement of partners, directors, Karta etc., Additional Place of Business, and other amendments relating to particulars of FORM REG-01 other than the Principal Place of Business, the certificate of registration shall stand amended upon submission and online validation.&lt;/li&gt;
+
+&lt;li&gt;Online verification of the mobile number and email address of the Primary Authorised Signatory and one selected Promoter/Partner/Director/Karta/Member/Trustee, etc., is mandatory.&lt;/li&gt;
+
+&lt;li&gt;The said online verification of the mobile number and email address (OTP verification), can be done through the Common Portal using the following link:&lt;a href="https://services.gst.gov.in/services/otpVerification" target="blank"&gt;https://services.gst.gov.in/services/otpVerification
+&lt;/a&gt;which can also be accessed through: Services-&gt;Registration-&gt;OTP verification of GSTIN.&lt;/li&gt;
+
+&lt;li&gt;A period of 3 days from the date of submission of the application will be provided for completing the prescribed OTP verification. If verification is not completed successfully within this period, the Application Reference Number (ARN) will not be generated.&lt;/li&gt;
+
+
+&lt;li&gt;PAN, Director Identification Number (DIN) and Corporate Identification Number (CIN), wherever applicable, shall be validated online by the system. The ARN will be generated after successful completion of the required validations.&lt;/li&gt;
+
+&lt;li&gt;The amended Registration Certificate shall be made available to the registered person on the common portal, wherever applicable, upon successful completion of the prescribed online verification and validations.&lt;/li&gt;
+
+&lt;p&gt;Taxpayers are advised to furnish accurate particulars and upload the relevant supporting documents while submitting FORM GST REG-14. They should also ensure successful completion of the prescribed online verification, wherever applicable.&lt;/p&gt;
+
+
+Thanking you, &lt;br&gt;
+Team GSTN</description><pubDate>Sun, 11 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Advisory on Enhancements Related to Composition Levy Functionality under GST</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>685</guid><description>
+ 
+&lt;p&gt;Some changes have been introduced on the GST portal for taxpayers registered under or opting for, the Composition Scheme. These changes will apply to applications filed through Form REG-01, CMP-02, CMP-04 and REG-14.&lt;/p&gt;
+
+&lt;ol&gt;
+&lt;li&gt; Introduction of New Composition Category&lt;/br&gt;
+&lt;p&gt;A new category has been introduced for composition taxpayers:&lt;b&gt;“Person eligible for composition levy under Section 10(2A)”&lt;/b&gt;
+&lt;p&gt;Accordingly, taxpayers will now have the following options related to composition scheme:&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Option A &lt;/b&gt;(Existing categories – multiple selections allowed)
+&lt;ul&gt;
+&lt;li&gt; Manufacturers, other than manufacturers of such goods as may be notified by the Government for which option is not available&lt;/li&gt;
+&lt;li&gt; Suppliers making supplies referred to in clause (b) of paragraph 6 of Schedule II &lt;/li&gt;
+&lt;li&gt; Any other supplier eligible for composition levy falling in Section 10(1) &lt;/li&gt; 
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;b&gt;Option B &lt;/b&gt;(New category – single selection)
+&lt;ul&gt;
+&lt;li&gt; Person eligible for composition levy under Section 10(2A) &lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Taxpayers can select either Option A categories or Option B category. But both the options cannot be selected together.&lt;/p&gt;
+ 
+&lt;/li&gt;
+
+&lt;li&gt; Facility to Change Composition Category through REG-14&lt;/br&gt;
+&lt;p&gt;A new functionality has been introduced to enable composition taxpayers to change/update their category through Amendment application (REG-14).&lt;/p&gt; 
+&lt;p&gt;Taxpayers must ensure that the selected category is correctly updated across all GSTINs linked to the same PAN.&lt;/p&gt;&lt;/li&gt;
+&lt;/ol&gt;
+ 
+Thanking you, &lt;br&gt;
+Team GSTN</description><pubDate>Sun, 11 Jan 2026 00:00:00 +0000</pubDate></item><item><title>TDS Registration Advisory for Dealers in Scrap and Other Notified Goods</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>684</guid><description>
+ 
+&lt;p&gt;The Government, vide Notification No. 25/2024-Central Tax dated 9 October 2024, had introduced TDS compliance requirements under Section 51 of the CGST Act, 2017, for businesses dealing in metal scrap. Accordingly, GSTN had earlier issued an advisory Dated:22.10.2024 regarding TDS registration.&lt;/p&gt;
+
+ 
+&lt;p&gt;Subsequently vide Notification No. 07/2026-Central Tax, Dated: 27th October 2026, the following categories of goods have also been notified under Tax Deducted at Source (TDS) provisions, in addition to metal scrap falling under Chapters 72 to 81 of the First Schedule to the Customs Tariff Act, 1975 (51 of 1975):&lt;/p&gt;
+&lt;ol type="i"&gt;
+    &lt;li&gt; Used cooking oil falling under heading 1518 of the First Schedule to the Customs Tariff Act, 1975 (51 of 1975);&lt;/li&gt;
+    &lt;li&gt;Waste and scrap of plastics falling under heading 3915 of the said First Schedule;&lt;/li&gt;
+    &lt;li&gt;Waste and scrap of tyres falling under heading 4004 of the said First Schedule;&lt;/li&gt;
+&lt;li&gt; Electrical and electronics waste and scrap falling under heading 8549 of the said First Schedule.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;Taxpayers engaged in the above categories are also required to select “Others” under the “Constitution of Business” section in Part B of Table 2 of Form GST REG-07. Upon selecting this option, a text box will appear in which the taxpayer must specify the relevant category (e.g. Used Cooking oil Dealers, Waste and Scrap of plastics Dealers, Waste and scrap of tyres Dealers, Electrical and electronics waste and scrap Dealers).&lt;/p&gt;
+&lt;p&gt;After specifying the relevant category, taxpayers must complete the remaining details in Form GST REG-07 and submit the application&lt;/p&gt;
+
+ 
+Thanking you, &lt;br&gt;
+Team GSTN</description><pubDate>Sun, 11 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Advisory on the Revised Process for Approval of Registration Cancellation application under Form GST REG-16</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>683</guid><description>
+ 
+&lt;p&gt;The self-cancellation process has been revised to incorporate system-based validations and facilitate the electronic approval of cancellation of registration, subject to the fulfilment of the prescribed conditions as per rule 20 of the Central GST Rules, 2017. The revised process is outlined below:&lt;/p&gt;
+
+&lt;ol&gt;
+&lt;li&gt;&lt;b&gt;Validation of Due Returns:&lt;/b&gt; The system will verify whether the taxpayer has filed all applicable returns that are due to be furnished on or before the effective date of cancellation specified in Form GST REG-16. The application for cancellation can be submitted only if all such returns have been filed. It is also to be noted that where  the details of outward supply in FORM GSTR-1 or Invoice Furnishing Facility of a tax period has been furnished, the return in FORM GSTR-3B for the that tax period, is also required to be furnished.&lt;/li&gt;
+
+&lt;li&gt;&lt;b&gt;Pending for Returns Filing: &lt;/b&gt; Once the initial return validations are successfully completed, the application may move to the "Pending for Returns Filing" stage if any returns are required to be furnished up to the effective date of cancellation but are not yet due for filing. The taxpayer must furnish these returns within their respective due dates.&lt;/li&gt;
+
+&lt;li&gt;&lt;b&gt;Non-Filing of Returns:&lt;/b&gt; If the taxpayer fails to furnish the required returns within the prescribed timelines, the application will be assigned to the jurisdictional tax officer for further action.&lt;/li&gt;
+
+&lt;li&gt;&lt;b&gt;Filing of Returns Within the Prescribed Timelines:&lt;/b&gt; If the taxpayer furnishes the required returns within the prescribed timelines, the application will be processed as follows:
+
+&lt;p&gt;a. Composition Taxpayers, Non-Resident Taxable Persons (NRTPs), OIDAR Taxpayers and Input Service Distributors (ISDs): Registration will be cancelled through electronic approval without officer intervention.&lt;/p&gt;
+
+&lt;p&gt;b. Regular, Casual and SEZ Taxpayers: The system will check the output tax liability (OTL) for each tax period, as follows:
+&lt;ul&gt;
+&lt;li&gt;OTL of &amp;#8377;2.5 lakh or less for each tax period: Registration will be cancelled through electronic approval without officer intervention.&lt;/li&gt;
+&lt;li&gt;OTL exceeding &amp;#8377;2.5 lakh for any tax period: Where applicable, the taxpayer must furnish Form GSTR-10 within three days from the due date of the returns identified in the "Pending for Returns Filing" stage. If this stage is not applicable, the three-day period will be calculated from the date of submission of the cancellation application. The application will move to the "Pending for Final Return" stage.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;b&gt;Thereafter:&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Form GSTR-10 filed within the prescribed timeline: Registration will be cancelled through electronic approval without officer intervention.&lt;/li&gt;
+&lt;li&gt;Form GSTR-10 not filed within the prescribed timeline: The application will be assigned to the jurisdictional tax officer for further action.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+
+&lt;li&gt;&lt;b&gt;Filing of Form GSTR-10 After Cancellation by the Tax Officer: &lt;/b&gt; Where the application is assigned to the tax officer and the registration is subsequently cancelled, the taxpayer will be required to furnish Form GSTR-10 in accordance with the existing process, i.e., within 90 days from the effective date of cancellation, wherever applicable.&lt;/li&gt;
+&lt;/ol&gt;
+
+ 
+Thanking you, &lt;br&gt;
+Team GSTN</description><pubDate>Sun, 11 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Advisory on Simplified Registration Scheme under Rule 14B of the CGST Rules, 2017</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>682</guid><description>
+&lt;p&gt;Pursuant to Notification No. 05/2026-Central Tax dated 26.10.2026, GSTN has introduced a facility on the GST Portal to enable eligible suppliers selling goods through e-Commerce Operators (ECOs) that collect tax at source under Section 52 of the CGST Act, 2017, to obtain registration under the Simplified Registration Scheme in terms of Rule 14B of the CGST Rules, 2017.&lt;/p&gt;
+
+&lt;p&gt;Under this scheme, eligible taxpayers can obtain GST registration in a State/Union Territory where they do not have a physical place of business by utilising approved warehouse addresses of e-Commerce Operators as their Principal Place of Business (PPoB) and Additional Place(s) of Business (APoB), subject to the prescribed conditions.&lt;/p&gt;
+ 
+ 
+&lt;p&gt;&lt;b&gt;(A) &amp;nbsp;Eligibility conditions:&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;Taxpayers intending to opt for registration under Rule 14B should ensure that they fulfil the following conditions:
+
+&lt;ol&gt;
+&lt;li&gt; The application shall be submitted in a State or Union territory where the taxpayer has neither a physical presence nor an active regular registration.&lt;/li&gt;
+&lt;li&gt; An application shall be applicable only in respect of jurisdictions other than those falling under the Other Territory category.&lt;/li&gt;
+&lt;li&gt; A single registration under the regular taxpayer category (through FORM GST REG-01 excluding composition taxpayer, ISD, SEZ Developer, SEZ Unit and casual taxpayer) shall be permitted in a State or Union territory against a single PAN under Rule 14B.&lt;/li&gt;
+&lt;li&gt; The taxpayer must have at least one regular and active GST registration under the same PAN in another State/UT (hereinafter referred to as the Home State GSTIN).&lt;/li&gt;
+&lt;li&gt; The Home State GSTIN must not be registered under Rule 14A or Rule 9A or belong to State Code 97. However, a taxpayer who has obtained registration under Rule 14A may withdraw from the said scheme and subsequently apply for registration under Rule 14B.&lt;/li&gt;
+&lt;li&gt; An application shall be permitted only where no proceedings under Section 29 have been initiated or no application for cancellation of registration has been filed in respect of the registration in the Home State or Union territory.&lt;/li&gt;
+&lt;li&gt; The total output tax liability on supplies made to registered persons should not exceed &amp;#8377;2.5 lakh per month, comprising CGST, SGST/UTGST and IGST, in terms of Rule 14B.&lt;/li&gt;
+&lt;li&gt;The registration obtained under Rule 14B shall be used exclusively for making supplies through e-Commerce Operators and shall not be used for making non-e-Commerce supplies.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;(B)&amp;nbsp;How to apply for registration under Rule 14B:&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;Eligible taxpayers may apply for registration under Rule 14B through the GST Portal by following the steps below:
+
+&lt;ol&gt;
+&lt;li&gt; Navigate to Services &amp;#8594; Registration &amp;#8594; New Registration.&lt;/li&gt;
+&lt;li&gt; Select the taxpayer category and proceed to Part B of FORM GST REG-01.&lt;/li&gt;
+&lt;li&gt; Under the ‘Business Details’ tab, select ‘Yes’ against ‘Option for Registration under Rule 14B’.&lt;/li&gt;
+&lt;li&gt; Accept the mandatory declaration confirming compliance with the conditions and restrictions prescribed under Rule 14B.&lt;/li&gt;
+&lt;li&gt; Enter the Home State GSTIN in the field ‘Enter GSTIN where you have physical presence in other state’. The GSTIN must be regular, active and registered under the same PAN as that of the applicant.&lt;/li&gt;
+&lt;li&gt; Under the ‘Reason to Obtain Registration’ field, the option ‘Selling through e-Commerce portal’ will be selected automatically.&lt;/li&gt;
+&lt;li&gt; Under the PPoB and APoB tab, the taxpayer is required to enter the ‘E-Commerce Operator GSTIN’. The Address Access Request will be triggered to the ECO. Upon approval of the request by the ECO, access will be granted to the applicant to view and select the places of business linked to that ECO. The GSTIN entered for the e-Commerce Operator must be regular and active and must belong to the same State in which the applicant is seeking registration. Moreover, the said GSTIN must have at least one active TCS registration under the same PAN and in the same State/UT in which registration is being sought.&lt;/li&gt;
+&lt;li&gt;The status of the address access request will be displayed as follows:&lt;/br&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(a)Pending for Approval: “Address Access Approval Pending from Primary Authorised Signatory of [GSTIN].”&lt;/br&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(b)Upon Approval: “Address Access Request Approved.”&lt;/br&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(c)Upon Rejection: “Address Access Request Rejected.”&lt;/br&gt;
+&lt;/li&gt;
+&lt;li&gt; Once access is approved, select the relevant approved warehouse address(es) to be declared as the PPoB and/or APoB.&lt;/li&gt;
+&lt;li&gt; Under ‘Nature of Possession of Premises’, the option ‘E-Commerce Operator’s Warehouse under Rule 14B’ will be selected automatically.&lt;/li&gt;
+&lt;li&gt; Complete the remaining details and submit the application&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;&lt;b&gt;(C) &amp;nbsp;Consent from e-Commerce Operators:&lt;/b&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt; Upon successful PAN validation and other prescribed system validations, the application will be forwarded to the concerned e-Commerce Operator(s) for their consent in respect of the selected warehouse address(es).&lt;/li&gt;
+&lt;li&gt; The concerned e-Commerce Operator(s) are required to provide consent within 7 working days of receiving the request.&lt;/li&gt;
+&lt;li&gt; The application will proceed to the next stage only after the requisite consent has been provided by the concerned e-Commerce Operator(s).&lt;/li&gt;
+&lt;li&gt; While providing consent, the e-Commerce Operator is also required to furnish the details of its Authorised Representative appointed in the concerned State/UT.&lt;/li&gt;
+&lt;li&gt; If the requisite consent for the PPoB is not received, the ARN will not be generated. Upon receipt of the requisite consent, the application will proceed to the next stage for Biometric-based Aadhaar Authentication and Document Verification, wherever applicable.&lt;/li&gt;
+&lt;li&gt; The e-Commerce Operator is advised not to file any application for amendment after providing consent for the PPoB and/or APoB and until the registration is approved. After the registration is granted to the supplier, the e-Commerce Operator may file an application for amendment. However, before filing such an application, the e-Commerce Operator shall withdraw the consent linked to all the concerned addresses.&lt;/li&gt;
+&lt;/ol&gt;
+
+
+&lt;p&gt;&lt;b&gt;(D) &amp;nbsp;Biometric-based Aadhaar Authentication and Document Verification:&lt;/b&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt; Upon receipt of consent from the concerned e-Commerce Operator(s), the system will check whether the prescribed Biometric-based Aadhaar Authentication and Document Verification requirements have already been completed for the Home State GSTIN. If the requisite verification has been completed earlier, the ARN will be generated.&lt;/li&gt;
+&lt;li&gt; If the prescribed verification has not been completed earlier, the Promoter/Partner (PP) and Primary Authorised Signatory (PAS) of the Home State GSTIN will be required to complete the prescribed Biometric-based Aadhaar Authentication and Document Verification process at the designated GST Seva Kendra (GSK)/facilitation centre, wherever applicable.&lt;/li&gt;
+&lt;li&gt; The PAS of the Home State GSTIN is required to select the person(s) who will undergo Aadhaar Authentication for the Rule 14B application. This selection can be made by logging into the Home State GSTIN through:&lt;br&gt;
+&lt;p&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Services &amp;#8594; Registration &amp;#8594; Selection of Persons for Aadhaar Authentication under Rule 14B.&lt;/b&gt;&lt;/li&gt;
+&lt;li&gt;The subsequent Biometric-based Aadhaar Authentication and Document Verification process will follow the existing workflow. Taxpayers can book appointments through the GSK Appointment Booking System.&lt;/li&gt;
+&lt;li&gt; The ARN will be generated upon successful completion of the requisite verifications within 15 days from the date of submission of Part B of FORM GST REG-01. If the prescribed verifications are not completed within the stipulated period, the ARN will not be generated.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;&lt;b&gt;(E) &amp;nbsp;Physical Verification and Processing of the Application:&lt;/b&gt;&lt;/p&gt;
+&lt;ol&gt; 
+&lt;li&gt;Upon generation of the ARN, the application will be assigned for a Field Visit if a Field Visit has not already been successfully conducted for the Home State GSTIN.&lt;/li&gt;
+&lt;li&gt; Upon successful completion of the Field Visit or expiry of 30 days from the date of ARN generation, whichever is earlier, the application will be deemed approved.&lt;/li&gt;
+&lt;li&gt; Upon approval, the Registration Certificate will be generated electronically.&lt;/li&gt;
+&lt;li&gt; In case of rejection, an intimation in FORM GST REG-05A will be issued electronically.&lt;/li&gt;
+&lt;li&gt; Where applications under Rule 14B are under process in multiple States or Union territories and a Field Visit associated with the GSTIN of the selected Home State, in connection with any such application, results in negative remarks, all such applications pending under Rule 14B shall be auto-rejected in FORM GST REG-05A.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;The registration granted under Rule 14B is subject to electronic cancellation in terms of clause (a) of sub-rule (24) of Rule 14B.&lt;/p&gt;
+ 
+
+
+ 
+Thanking you, &lt;br&gt;
+Team GSTN</description><pubDate>Sun, 11 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Advisory on Important Changes in FORM GST REG-01 for GST Registration</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>681</guid><description>
+ 
+&lt;p&gt; Taxpayers intending to obtain registration under GST are hereby informed that FORM GST REG-01 has been revised on GST portal to incorporate certain changes in the registration application process. The revised form introduces additional information requirements and standardises the documentary requirements relating to constitution of business, principal and additional places of business and other registration particulars.&lt;/p&gt;
+ 
+&lt;p&gt;The important changes are highlighted below for the information and guidance of taxpayers:&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;1. Constitution of Business:&lt;/b&gt; One Person Company (OPC) has been introduced as a separate category under the constitution of business. Further, applicants are required to upload the relevant supporting documents as specified against the selected constitution of business, such as Certificate of Incorporation, Partnership Deed, Registration Certificate or other proof substantiating constitution, as applicable.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;2. SEZ Registration:&lt;/b&gt; A new field for entering the SEZ Entity ID has been introduced for applicants seeking registration as an SEZ Unit or SEZ Developer.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;3. E-commerce Operator under Section 9(5):&lt;/b&gt; A separate section has been introduced for applicants seeking registration as an e-commerce operator liable to pay tax under Section 9(5) of the CGST Act, 2017. Applicants will be required to furnish details regarding their physical presence in the State/UT and, where applicable, details of their authorised representative.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;4. Existing Registrations:&lt;/b&gt; The particulars of existing registrations required to be furnished in the application have been revised. The revised form specifically provides for disclosure of GSTIN, Professional Tax Registration Number and Professional Tax Enrolment Registration Number, along with other applicable registration particulars.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;5. Principal Place of Business (PPoB) and Additional Place of Business (APoB):&lt;/b&gt; The classification of possession of business premises has been revised and standardised. Separate categories have been provided for owned premises, premises in the name of a deceased ancestor, rented/leased premises, consent-based premises, co-working spaces and SEZ premises. The supporting documents required for each category have also been specified. Taxpayers are advised to select the appropriate category and furnish the prescribed documentary evidence while applying for registration.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;6. Nature of Business Activities:&lt;/b&gt; The list of business activities has been expanded to include additional categories and disclosures, such as factory registration particulars, Authorised Economic Operator (AEO) details, co-working space, health and fitness clubs, renting/leasing of immovable property, renting/hiring of motor vehicles, vessels or aircraft, etc.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;7. Bank Account Details:&lt;/b&gt; Taxpayers are required to furnish details of their bank accounts, wherever available, at the time of filing FORM GST REG-01. Details of up to 10 bank accounts may be reported. Where bank account details are not available at the time of application, the same are required to be furnished within 30 days from the date of issuance of the registration certificate in FORM GST REG-06.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;8. DIN of Designated Partners:&lt;/b&gt; In case of a Limited Liability Partnership (LLP), the Director Identification Number (DIN) of the designated partners is required to be furnished in the registration application.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;9. Online Validation of Identification Numbers: &lt;/b&gt; The Corporate Identification Number (CIN), Foreign Company Registration Number (FCRN), Limited Liability Partnership Identification Number (LLPIN) and Foreign Limited Liability Partnership Identification Number (FLLPIN), wherever applicable, shall be validated online by the system. The ARN will be generated only after successful validation of the required filled up information.&lt;br&gt;&lt;/br&gt;
+Taxpayers are advised to carefully review the revised FORM GST REG-01 and keep the relevant information and supporting documents ready before initiating an application for registration, so as to ensure accurate and complete filing and avoid delays in processing.&lt;/br&gt;&lt;/br&gt;
+For further details, taxpayers may refer to Notification No. 05/2026-Central Tax dated 26.10.2026 (pages 16 to 42) and Circular No. 257/03/2026-GST dated 26.10.2026.&lt;/p&gt;
+
+ 
+Thanking you, &lt;br&gt;
+Team GSTN</description><pubDate>Sun, 11 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of October, 2026</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>680</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of October, 2026.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/gst_revenue_report_final_for_publishing_oct_2026.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/gst_revenue_report_final_for_publishing_oct_2026.pdf
+&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Sun, 11 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Advisory on “Multistate Registration” Facility for GST Registration</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>674</guid><description>&lt;p&gt;&amp;nbsp;&amp;nbsp; 1.It is informed that an option for “Multistate Registration” has been introduced. The functionality enables taxpayers to apply for registration in multiple States/UTs simultaneously. Taxpayers seeking GST registration in more than one State/UT under the same PAN can use this functionality. Currently, the functionality is available only for Normal Taxpayers.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&amp;nbsp; 2.A “Multistate Registration” tab has been introduced in the homepage of the Common Portal, where Taxpayers can select multiple States/UTs for registration. Upon selection of the required States/UTs, a Master TRN is generated.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&amp;nbsp; 3.Using the Master TRN, the applicant can provide the Common Registration Information (CRI), comprising details such as Business Details, Promoter/Partner details, Authorised signatory, Authorised representative, and Goods and Services. The Master TRN is required to be submitted within 15 days.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&amp;nbsp; 4.Once the CRI is submitted, individual TRNs are generated for each selected State/UT. In the respective individual TRN, the common information already provided through the CRI is auto populated and remains editable. Further, the applicant is required to provide the remaining information such as Principal Place of Business (PPoB), Additional Place of Business (APoB), State-specific Information, and Aadhaar authentication.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&amp;nbsp; 5.Thus, the applicant is not required to enter the common information separately for each State/UT Registration application. The functionality reduces repetitive data entry and facilitates ease of doing business.&lt;/p&gt;
+
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Sat, 10 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of September, 2026</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>673</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of September, 2026.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/final_gst_revenue_report_for_publishing_monthly_sep_2026.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/final_gst_revenue_report_for_publishing_monthly_sep_2026.pdf&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Sat, 10 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of August, 2026</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>670</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of August, 2026.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/aug_2026_gst_revenue_report_final_for_publishing_monthly.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/aug_2026_gst_revenue_report_final_for_publishing_monthly.pdf&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Fri, 09 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of July, 2026</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>669</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of July, 2026.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/final_for_publishing_july_2026_monthly_gst_revenue_report.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/final_for_publishing_july_2026_monthly_gst_revenue_report.pdf&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Thu, 08 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Advisory on Revision of Timeline for Amendment of Aggregate Annual Turnover (AATO), 2026</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>666</guid><description>&lt;ul&gt;&lt;p&gt;It is informed that the Aggregate Annual Turnover (AATO) functionality is currently being upgraded to enable automatic updation of AATO as subsequent returns are filed post amendment window. As this enhanced functionality is being deployed from 1st July 2026, the window for amendment of AATO by taxpayers for FY 2025-26 has been revised on the GST Portal.&lt;/p&gt;
+
+&lt;p&gt;GSTN had earlier issued an advisory dated 02 May 2022 regarding the functionality for amendment of Aggregate Annual Turnover (AATO) on the GST Portal, which was applicable for AATO till FY 2024-25. Under the said advisory, taxpayers were provided the facility to amend their turnover during the month of May.&lt;/p&gt;
+
+&lt;p&gt;In continuation thereof, it is informed that the timelines for submission of amendment applications and verification of amended AATO details by Tax Officers, in respect of FY 2025-26, have been revised.&lt;/p&gt;
+
+&lt;p&gt;To ensure greater consistency, accuracy, and uniformity in the reporting of AATO across various modules of the GST Portal, certain system-level enhancements are being implemented. Consequently, the revised timelines for amendment of AATO for FY 2025-26 by the taxpayers and subsequent action by the tax officers are as under:&lt;/p&gt;
+
+&lt;table border ="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; margin-top: 10px; margin-bottom: 15px; margin-left: auto; margin-right: auto;"&gt;
+&lt;thead&gt;
+  &lt;tr&gt;
+    &lt;th style="text-align: left; background-color: #f2f2f2;"&gt;Activity&lt;/th&gt;
+	&lt;th style="text-align: left; background-color: #f2f2f2;"&gt;Timeline&lt;/th&gt;
+	 &lt;/tr&gt;
+  &lt;/thread&gt;
+   &lt;tbody&gt;
+     &lt;tr&gt;
+	  &lt;td&gt;AATO Amendment Application window for FY 2025-26&lt;/td&gt;
+	  &lt;td&gt;01 July to 31 July 2026&lt;/td&gt;
+	  &lt;/tr&gt;
+	  &lt;tr&gt;
+	   &lt;td&gt;Review by jurisdictional Tax officer&lt;/td&gt;
+	   &lt;td&gt;01 Aug to 15 Aug 2026&lt;/td&gt;
+	 &lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+    
+&lt;p&gt;Accordingly, the facility for amendment of AATO, which was earlier available during May as per the previous advisory, shall now be made available from 01 July to 31 July 2026 for FY 2025-26. The amended AATO details will be available for review of Tax Officers from 01 Aug to 15 Aug.&lt;/p&gt;
+
+&lt;p&gt;All taxpayers are requested to take note of the revised timelines and carefully review the AATO details while submitting the amendment application and ensuring that the amended details are accurate before submission.&lt;/p&gt;
+
+&lt;p&gt;In case of any difficulty or concern, taxpayers are advised to raise a grievance through the Self-Service Portal available on the GST Portal, along with all relevant details, to facilitate prompt and effective resolution.&lt;/p&gt;
+
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Wed, 07 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of June, 2026</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>665</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of June, 2026.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/for_publishing_monthly_gst_revenue_june_2026.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/for_publishing_monthly_gst_revenue_june_2026.pdf&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Wed, 07 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of May, 2026</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>662</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of May, 2026.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_may_2026_for_publishing.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_may_2026_for_publishing.pdf&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Tue, 06 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of Apr, 2026</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>659</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of Apr, 2026.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/for_publishing_monthly_gst_data_for_apr_2026.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/for_publishing_monthly_gst_data_for_apr_2026.pdf&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Mon, 05 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of Mar, 2026</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>654</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of Mar, 2026.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/monthly_gst_data_for_mar_2026_for_publishing_final.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/monthly_gst_data_for_mar_2026_for_publishing_final.pdf&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Sun, 04 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of Feb, 2026</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>651</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of Feb, 2026.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/final_approved_monthly_gst_data_for_website_feb_2026_01032026.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/final_approved_monthly_gst_data_for_website_feb_2026_01032026.pdf&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Sat, 03 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of Jan, 2026</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>648</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of Jan, 2026.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/final_approved_monthly_gst_data_for_publishing_jan_2026_01022026.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/final_approved_monthly_gst_data_for_publishing_jan_2026_01022026.pdf&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Fri, 02 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of Dec, 2025</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>644</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of Dec, 2025.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/monthly_gst_data_for_publishing_dec_2025_final_01jan2026.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/monthly_gst_data_for_publishing_dec_2025_final_01jan2026.pdf&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate></item><item><title>Enhancements in Refund Application (FORM GST RFD-01)</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>691</guid><description>
+&lt;p&gt;&lt;b&gt;Subject&lt;/b&gt;: Implementation of Enhancements in FORM GST RFD-01 pursuant to &lt;b&gt;Notification No. 05/2026-Central Tax dated 26 October 2026&lt;/b&gt;&lt;/p&gt;
+
+&lt;p&gt;In accordance with the amendments introduced vide Notification No. 05/2026-Central Tax dated 26 October 2026, various enhancements are being introduced in the refund application functionality (FORM GST RFD-01) on the GST Portal.&lt;/p&gt;
+
+&lt;p&gt;These changes are intended to align the refund application process with the amended provisions of the CGST Rules, 2017 and facilitate improved reporting, validation and processing of refund claims.&lt;/p&gt;
+
+&lt;ol&gt;
+&lt;li&gt;&lt;b&gt;Key Enhancements in Refund Application&lt;/b&gt;&lt;/li&gt;
+&lt;p&gt;Some of the major enhancements being introduced in the applicable refund categories, including refunds on account of Inverted Duty Structure (IDS) and Zero-Rated Supplies are as follows:&lt;/p&gt;
+&lt;ol type="a"&gt;
+&lt;li&gt;&lt;b&gt;Statement-related Changes&lt;/b&gt;&lt;/li&gt;
+&lt;ul&gt;
+&lt;li&gt;Existing statements are renamed, wherever applicable, in accordance with the revised requirements&lt;/li&gt;
+&lt;li&gt;Additional columns relating to HSN/SAC and applicable tax rates are being introduced in the relevant statements as per the notified format.&lt;/li&gt;
+&lt;li&gt;Applicability of the respective statements shall be aligned with the relevant refund categories.&lt;/li&gt;
+&lt;li&gt;Detailed Read Me instructions have been incorporated in the respective statements wherever new columns have been introduced. Taxpayers are advised to refer to these instructions for details regarding the information to be furnished and the manner in which such information is to be reported.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;li&gt;&lt;b&gt;Declarations and Undertakings&lt;/b&gt;&lt;/li&gt;
+&lt;p&gt;The applicable declarations and undertakings in FORM GST RFD-01 are being revised and updated in line with the amended provisions.&lt;/p&gt;
+&lt;li&gt;&lt;b&gt;Business Profile&lt;/b&gt;&lt;/li&gt;
+&lt;p&gt;An optional field is being introduced in FORM GST RFD-01 to enable taxpayers to provide a brief description of the nature of their business.&lt;/p&gt;
+&lt;li&gt;&lt;b&gt;Statement Validation&lt;/b&gt;&lt;/li&gt;
+&lt;p&gt;For certain refund categories, including Inverted Duty Structure (IDS) and Export of Goods without Payment of Tax (excluding electricity), validation of statements shall now be carried out individually at the time of uploading each JSON file, instead of carrying out consolidated validation of all statements.&lt;/p&gt;
+&lt;/ol&gt;
+
+&lt;li&gt;&lt;b&gt;Introduction of New Refund Categories&lt;/b&gt;&lt;/li&gt;
+&lt;p&gt;Two new refund categories are being introduced on the GST Portal:&lt;/p&gt;
+&lt;ol type="a"&gt;
+&lt;li&gt;&lt;b&gt;Refund on Account of Supplies Made to Merchant Exporters &amp;quot;ITC accumulated due to inverted tax structure in cases where supply of goods has been made under notification No. 40/2017-CT(R) dated 23.10.2017 and notification No. 41/2017-IT(R) dated 23.10.2017(clause (ii) of first proviso to section 54(3))&amp;quot;&lt;/b&gt;&lt;/li&gt;
+&lt;p&gt;A separate refund category is being introduced for refund claims pertaining to supplies made to merchant exporters.
+&lt;ul&gt;
+&lt;li&gt;This refund category shall be applicable for the period commencing from November 2024 or the date of registration of the taxpayer, whichever is later.&lt;/li&gt;
+&lt;li&gt;Refund claims pertaining to the period from the above applicable date onwards shall be filed under this newly introduced refund category.&lt;/li&gt;
+&lt;li&gt;Refund claims pertaining to any period prior to the above applicable date shall continue to be filed under the existing applicable refund category and process.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;li&gt;&lt;b&gt;Refund on Account of Upward Revision in Prices &amp;quot;Refund of Additional Integrated tax paid on Upward Revision in price of goods subsequent to export&amp;quot;&lt;/b&gt;&lt;/li&gt;
+
+&lt;p&gt;A new refund category is being introduced on the GST Portal for refund claims arising on account of upward revision in prices.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;This new refund category shall be enabled on the GST Portal with effect from 1 December 2026.&lt;/li&gt;
+&lt;li&gt;Accordingly, from 1 December 2026 onwards, any refund application pertaining to upward revision in prices shall be filed under this newly introduced refund category.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Taxpayers are advised to select the new refund category, wherever applicable, while filing such refund claims.&lt;/p&gt;
+&lt;/ol&gt;
+&lt;li&gt;&lt;b&gt;Effective Date and Action Required for Existing Applications&lt;/b&gt;&lt;/li&gt;
+&lt;p&gt;The enhanced refund application functionality shall be made available on the GST Portal with effect from 1 December 2026.&lt;/p&gt;
+&lt;p&gt;Accordingly, all refund applications filed on or after this date shall be required to be furnished using the revised formats, statements, declarations and undertakings, as applicable to the respective refund category.&lt;/p&gt;
+&lt;p&gt;Taxpayers are advised to take note of the following transition provisions:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;b&gt;Applications already filed and ARN generated:&lt;/b&gt; Refund applications that have already been finally filed and for which an Application Reference Number (ARN) has been generated shall remain unaffected. No fresh application is required in respect of such applications.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Applications in Draft/Saved Draft/Submitted Status:&lt;/b&gt; Applications already available in Draft, Saved Draft or Submitted status as on 1st December 2026 shall not be used for filing under the enhanced functionality. Taxpayers shall be required to initiate a fresh refund application using the revised format and furnish the requisite details afresh.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;li&gt;&lt;b&gt;Advisory to Taxpayers&lt;/b&gt;&lt;/li&gt;
+&lt;p&gt;Taxpayers intending to file refund applications are advised to:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;review the revised refund categories and select the appropriate category;&lt;/li&gt;
+&lt;li&gt;use the updated statements and formats available on the GST Portal;&lt;/li&gt;
+&lt;li&gt;carefully refer to the Read Me instructions provided in the respective statements before furnishing the required details;&lt;/li&gt;
+&lt;li&gt;ensure successful validation of the applicable statements/JSON files before proceeding with filing; and&lt;/li&gt;
+&lt;li&gt;review the status of any existing refund application and take necessary action in accordance with the transition provisions mentioned above.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/ol&gt;
+
+&lt;br&gt;
+Team GSTN</description></item><item><title>Advisory – Scheduled Maintenance of e-Invoice Services.</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>690</guid><description>&lt;p&gt;Dear Taxpayers,&lt;/p&gt;
+&lt;p&gt;A scheduled maintenance exercise is planned from 28-Nov-2026 0900 to 29-Nov-2026 1300 for the e-invoice system.
+The e-Invoice JSON download functionality (through the portal and APIs) would remain temporarily unavailable during this period.
+Taxpayers are advised to plan any of their related activities accordingly.&lt;/p&gt;
+&lt;p&gt;The generation of e-invoice IRN would continue to be available uninterrupted during this period.&lt;/p&gt;
+Thanking you, &lt;br&gt;
+Team GSTN</description></item><item><title>Advisory: Introduction of Metro Rail as an Additional Mode of Transport in the E-Way Bill System</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>689</guid><description>
+
+ 
+&lt;p&gt;In accordance with Notification No. 05/2026–Central Tax dated 26.10.2026, effective from 01.11.2026, Metro Rail has been included under Rule 138(2A) of the CGST Rules, 2017, for the transportation of goods.&lt;/p&gt;
+
+ 
+ 
+&lt;p&gt;Accordingly, Metro Rail has been introduced as an additional mode of transport in the E-Way Bill system. Taxpayers and transporters can now select Metro Rail as the mode of transportation while generating E-Way Bills or updating Part-B details.&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;1. Availability of the Facility&lt;/b&gt;&lt;/p&gt;
+ 
+&lt;p&gt;The new transport mode has been enabled for the following functionalities through Web, Excel and API interfaces:&lt;/p&gt;
+ 
+&lt;p&gt;1. E-Way Bill Generation&lt;/p&gt;
+&lt;p&gt;2. Part-B Update&lt;/p&gt;
+&lt;p&gt;3. Vehicle Update&lt;/p&gt;
+&lt;p&gt;4. Consolidated E-Way Bill Generation&lt;/p&gt;
+&lt;p&gt;5. Consolidated E-Way Bill Re-generation&lt;/p&gt;
+
+&lt;p&gt;Current Deployment Status:&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;•Web Users:&lt;/b&gt; The facility is currently available in the Production environment.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;•API Users:&lt;/b&gt; The functionality has been released in the Sandbox environment to facilitate integration and testing. API users are advised to undertake the necessary changes and complete testing before its rollout in Production.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;2. Important Instructions&lt;/b&gt;&lt;/p&gt;
+
+&lt;p&gt;a) Taxpayers and transporters transporting goods through Metro Rail are required to select Metro Rail as the mode of transportation.&lt;/p&gt;
+&lt;p&gt;b) Entry of the Transport Document Number is mandatory when Metro Rail is selected.&lt;/p&gt;
+&lt;p&gt;c) The correct Transport Document Number and other relevant transportation details must be furnished before submission.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;3. Action Required&lt;/b&gt;&lt;/p&gt;
+
+&lt;p&gt;Taxpayers and transporters are advised to select Metro Rail as the appropriate mode of transport while generating E-Way Bills or updating Part-B details for goods transported through Metro Rail.&lt;/p&gt;
+
+&lt;p&gt;API users are advised to make the necessary changes in their systems and validate the functionality in the Sandbox environment. The availability of the facility in the API Production environment will be communicated separately.&lt;/p&gt;
+
+&lt;p&gt;All stakeholders are requested to take note of the above changes.&lt;/p&gt;
+ 
+ 
+
+Thanking you, &lt;br&gt;
+Team GSTN</description></item><item><title>Subject: Advisory on Implementation of e-Invoicing for RCM Domestic Supplies (RCMDOM) and Import of Services (RCMIMP) with effect from 1st January 2027</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>688</guid><description>
+&lt;p&gt;Dear Taxpayers,&lt;/p&gt;
+ 
+&lt;p&gt;This is in continuation of the &lt;a href="https://services.gst.gov.in/services/advisoryandreleases/read/678" target="blank"&gt; earlier advisory dated 16 October 2026&lt;/a&gt; regarding the introduction of e-Invoicing for recipient-generated self-invoices under the Reverse Charge Mechanism (RCM) for domestic supplies received from unregistered persons (RCMDOM) and import of services (RCMIMP).&lt;/p&gt;
+
+ 
+ 
+&lt;p&gt;The Government, vide Notification No. 04/2026-Central Tax dated 26 October 2026, has extended the applicability of e-Invoicing to the above two categories of supplies &lt;b&gt;with effect from 1 January 2027.&lt;/b&gt; The corresponding amendments to the CGST Rules and e-Invoice schema have also been notified vide Notification No. 05/2026-Central Tax dated 26 October 2026. In this regard, taxpayers and other stakeholders are informed of the following:&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;1.  Sandbox Availability&lt;/b&gt;&lt;/p&gt;
+ 
+&lt;p&gt;The functionality for RCMDOM and RCMIMP has already been made available in the sandbox environments of all six authorised Invoice Registration Portals (IRPs), as communicated through the earlier advisory. Taxpayers, GST Suvidha Providers, Application Service Providers, ERP providers and other integration partners are advised to complete the necessary development and testing using the respective IRP sandbox environments.&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;2.  Production Rollout and Voluntary Early Adoption&lt;/b&gt;&lt;/p&gt;
+ 
+&lt;p&gt;As a measure of facilitation and for smooth transition, the functionality is proposed to be enabled in the production environments of IRPs from 15 December 2026. During the period from 15 December to 31 December 2026, eligible taxpayers may voluntarily generate IRN for domestic supplies received from unregistered persons (RCMDOM) and import of services (RCMIMP) in the production environment to facilitate early adoption and integration readiness.&lt;/p&gt;
+ 
+&lt;p&gt;
+&lt;strong&gt;&lt;em&gt;
+        It may be noted that mandatory e-Invoicing for these two supply types would take effect from
+        1 January 2027 only, in accordance with the notified provisions.
+&lt;/em&gt;&lt;/strong&gt;
+    Taxpayers, GSPs, ASPs, ERP providers and other integration partners are advised to use the sandbox
+    environments for testing with sample data. The production environment should be used only for genuine
+    transactions.
+&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;3.&lt;/b&gt; For the new supply types RCMDOM and RCMIMP, the system will accept documents dated 15 December 2026 or later, for IRN generation in the production environment.&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;4. Technical Specifications and Release Notes&lt;/b&gt;&lt;/p&gt;
+ 
+&lt;p&gt;Detailed technical specifications, business validations, validation codes and other implementation requirements for RCMDOM and RCMIMP are available through the NIC e-Invoice API Developer Portal: &lt;a href="https://einv-apisandbox.nic.in/" target="blank"&gt;https://einv-apisandbox.nic.in/&lt;/a&gt;&lt;/p&gt;&lt;/p&gt;
+
+&lt;p&gt;Taxpayers, GSPs, ASPs, ERP providers and other integration partners are advised to refer to the relevant NIC IRP-1 release notes and technical documentation while implementing the changes.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;5. Readiness for Implementation&lt;/b&gt;&lt;/p&gt;
+
+&lt;p&gt;Taxpayers, GSPs, ASPs, ERP providers and other integration partners are requested to complete the necessary system development, integration and testing activities well before 1 January 2027. Stakeholders are also requested to sensitise their wider ecosystem partners and ensure readiness for the implementation of the new reporting requirements.&lt;/p&gt;
+
+&lt;p&gt;For all other matters relating to applicability, scope, exemptions and compliance requirements, taxpayers are advised to refer to Notification No. 04/2026-Central Tax, Notification No. 05/2026-Central Tax and the relevant circulars issued by the Government. For further updates, taxpayers may visit the official e-Invoice portal at &lt;a href="https://einvoice.gst.gov.in/" target="blank"&gt;https://einvoice.gst.gov.in.&lt;/a&gt;&lt;/p&gt;&lt;/p&gt;
+ 
+ 
+ 
+ 
+ 
+
+Thanking you, &lt;br&gt;
+Team GSTN</description></item><item><title>Introduction of e-Invoicing Facility for Recipient Generated Self Invoices under Reverse Charge Mechanism for Domestic Supplies from Unregistered Persons (RCMDOM) and Import of Services (RCMIMP)</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>678</guid><description>&lt;p&gt;Dear Taxpayers,&lt;/p&gt;
+&lt;p&gt; The GST Council, in its 57th meeting has recommended extending e-invoicing to domestic supplies received from an unregistered person where the tax is payable under reverse charge mechanism, as well as to the import of services, for taxpayers having aggregate annual turnover of Rs. 5 crore and above. Accordingly, the e-Invoicing system is being enhanced to facilitate the reporting of recipient generated self-invoices under the Reverse Charge Mechanism (RCM). Accordingly, two new supply types, namely RCMDOM (Reverse Charge Mechanism on Domestic) and RCMIMP (Reverse Charge Mechanism on Import of Services), are being introduced to enable reporting of self-invoices for specified domestic supplies received from unregistered persons under RCM and import of services from suppliers located outside India.&lt;/p&gt;
+
+&lt;p&gt;The new functionality would enable eligible registered taxpayers to generate Invoice Reference Numbers (IRNs) for such self-invoices in accordance with the applicable provisions of GST law.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;1. Introduction of New Supply Types&lt;/b&gt;&lt;/p&gt;
+
+&lt;p&gt;The following two supply types are being incorporated into the existing e-Invoice framework:&lt;/p&gt;
+
+&lt;table border="1" cellpadding="5" cellspacing="0"&gt;
+&lt;tr&gt;
+&lt;th&gt;Supply Type&lt;/th&gt;
+&lt;th&gt;Description&lt;/th&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;b&gt;RCMDOM&lt;/b&gt;&lt;/td&gt;
+&lt;td&gt;
+            Recipient generated self-invoices for specified domestic supplies
+            received from unregistered persons, where the registered recipient
+            is liable to pay tax under RCM.
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;b&gt;RCMIMP&lt;/b&gt;&lt;/td&gt;
+&lt;td&gt;
+            Recipient generated self-invoices for import of services from
+            suppliers located outside India, where the registered recipient
+            is liable to pay tax under RCM.
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
+  
+
+&lt;p&gt;&lt;b&gt;2. Applicability&lt;/b&gt;&lt;/p&gt;
+
+&lt;p&gt;The new functionality is intended for registered taxpayers having an Aggregate Annual Turnover (AATO) of &amp;#8377;5 crore and above (i.e. the current eligibility threshold for e-Invoicing), subject to the relevant statutory provisions and notifications to be issued by the government in this regard. The scope, applicability and effective date of the requirement would be governed by the applicable notifications and provisions of GST law.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;3. Reporting of Recipient Generated Self-Invoices&lt;/b&gt;&lt;/p&gt;
+
+&lt;p&gt;Under the existing B2B e-Invoice framework, invoices are ordinarily reported by registered suppliers. The proposed enhancement would extend the facility to eligible and active registered recipients for reporting self-invoices issued in respect of specified RCM transactions. For such transactions, taxpayers would be required to select the appropriate supply type code, &lt;b&gt;RCMDOM or RCMIMP&lt;/b&gt;, while reporting the self-invoice through an authorised IRP. Upon successful submission and validation of the prescribed invoice particulars, an Invoice Reference Number (IRN) would be generated in accordance with the applicable e-Invoice specifications.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;4. Implementation and Availability in Sandbox&lt;/b&gt;&lt;/p&gt;
+
+&lt;p&gt;The necessary system enhancements for incorporating the two new supply types, RCMDOM and RCMIMP, have been implemented in the sandbox environments of all six authorised Invoice Registration Portals (IRPs). Taxpayers, GST Suvidha Providers (GSPs), Application Service Providers (ASPs), ERPs and other integration partners may access the sandbox environments through the respective IRP portals listed below to undertake testing and prepare their systems for integration.&lt;/p&gt;
+
+&lt;table border="1" cellpadding="5" cellspacing="0"&gt;
+&lt;tr&gt;
+&lt;th&gt;IRP&lt;/th&gt;
+&lt;th&gt;Portal URL&lt;/th&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;NIC IRP-1&lt;/td&gt;
+&lt;td&gt;&lt;a href="https://einvoice1.gst.gov.in"&gt;https://einvoice1.gst.gov&lt;/a&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;NIC IRP-2&lt;/td&gt;
+&lt;td&gt;&lt;a href="https://einvoice2.gst.gov.in"&gt;https://einvoice2.gst.gov.in&lt;/a&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Cygnet IRP-3&lt;/td&gt;
+&lt;td&gt;&lt;a href="https://einvoice3.gst.gov.in"&gt;https://einvoice3.gst.gov.in&lt;/a&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Clear IRP-4&lt;/td&gt;
+&lt;td&gt;&lt;a href="https://einvoice4.gst.gov.in"&gt;https://einvoice4.gst.gov.in&lt;/a&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;EY IRP-5&lt;/td&gt;
+&lt;td&gt;&lt;a href="https://einvoice5.gst.gov.in"&gt;https://einvoice5.gst.gov.in&lt;/a&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;IRIS IRP-6&lt;/td&gt;
+&lt;td&gt;&lt;a href="https://einvoice6.gst.gov.in"&gt;https://einvoice6.gst.gov.in&lt;/a&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;p&gt;&lt;b&gt;NIC e-Invoice API Developer Portal&lt;/b&gt; :&lt;a href="https://einv-apisandbox.nic.in/ "&gt;https://einv-apisandbox.nic.in/&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;The implementation, applicable business validations and validation codes for these two supply types would be uniform across all six IRPs, in accordance with the technical specifications and release note issued by NIC IRP-1.The functionality is presently available for sandbox testing and integration. The date of production rollout and commencement of the associated reporting requirements would be communicated in due time.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;5. Further Guidelines, Webinar and Preparatory Activities&lt;/b&gt;&lt;/p&gt;
+
+&lt;p&gt;NIC IRP-1 would issue a detailed release note covering the technical specifications, business validations, validation codes and other operational requirements relating to RCMDOM and RCMIMP. Taxpayers and integration partners are advised to refer to the release note for detailed implementation requirements.&lt;/p&gt;
+
+&lt;p&gt;GSTN along with IRPs would also organise a webinar to explain the new functionality and address relevant implementation aspects. The details of the webinar would be communicated separately.&lt;/p&gt;
+
+&lt;p&gt;Taxpayers, GSPs, ASPs, ERPs and other stakeholders are requested to sensitise their wider ecosystem partners about these changes and undertake the necessary system development, integration and testing activities to ensure readiness for implementation. Taxpayers are advised to regularly visit the official e-Invoice portal &lt;a href="https://einvoice.gst.gov.in"&gt;https://einvoice.gst.gov.in&lt;/a&gt; for further updates and announcements.&lt;/p&gt; 
+
+Thanking You, &lt;br&gt;
+
+Team GSTN</description></item><item><title>Annual Returns in the form of GSTR-9/9C for FY 2025-26</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>677</guid><description>&lt;p&gt;Dear Taxpayer&lt;/p&gt;
+&lt;p&gt; Annual Returns in the form of GSTR-9/9C for FY 2025-26 have been enabled on the GST portal from 8th October 2026. Please ensure that all returns (GSTR 1 and GSTR 3B) for FY 2025-26 are filed to enable the tile of GSTR-9/9C. Further, in case of any assistance in filing the Annual Returns, the taxpayers are advised to raise a ticket on GSTN helpdesk at &lt;ul&gt;&lt;p&gt;&lt;a href="https://selfservice.gstsystem.in/." target="blank"&gt;https://selfservice.gstsystem.in/.&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;&lt;/p&gt;
+
+
+Thanks, &lt;br&gt;
+Team GSTN</description></item><item><title>FAQs in relation to recommendations of the 57th GST Council Meeting</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>676</guid><description>&lt;p&gt;&amp;nbsp;&amp;nbsp; The &lt;b&gt;FAQs on the 57th GST Council Meeting&lt;/b&gt; provide clarifications on key GST recommendations, procedural changes and their implications for taxpayers and businesses. They cover GST registration and amendments, cancellation procedures, simplified registration for eligible e-commerce sellers, faster and automated refund processing, and proposed changes to ITC refund calculations, including eligible input services and capital goods from specified dates.&lt;/p&gt;
+
+&lt;p&gt;&amp;nbsp; &amp;nbsp;The FAQs also clarify GST treatment and classification of certain goods, provisions relating to specified waste and scrap transactions, and changes concerning services such as helicopter passenger transport, hotel and restaurant services, and research and development. &lt;b&gt;These FAQs are intended to improve clarity and ease of compliance; however, they are for educational and guidance purposes and do not have independent legal validity.&lt;/b&gt; The applicable notifications, circulars and effective dates should be referred to before implementing any recommendation or clarification.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/faq_57th_%20gstc.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/faq_57th_%20gstc.pdf&lt;/a&gt;&lt;/p&gt;
+
+
+
+Thanking you , &lt;br&gt;
+
+Team GSTN
+&lt;p&gt;&lt;b&gt;Source: &lt;/b&gt;GST Council Website - Published on 12th October 2026&lt;/p&gt;</description></item><item><title>Advisory on use of version 3.3 of emSigner</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>672</guid><description>
+
+&lt;p&gt;This is an advance information to the all users – Taxpayers and Tax Officers, of GST System who use Digital Certificate Signature on the GST Portal.&lt;/p&gt;
+
+&lt;p&gt;A new version of emSigner (v3.3) is being made available for download for the purpose of providing compatibility with tokens (USB dongles) that are issued on or after 21-September-2026.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;A. Users with valid certificates:&lt;/b&gt; There is no change for the users having existing valid digital certificates and their existing token (USB Dongle) are working, as of 21-Sep-2026. If your existing DSC works normally, you may continue using your current emSigner version.&lt;/p&gt;
+&lt;p&gt;If you encounter signing failures or if your certificate does not appear for selection despite correctly installed token drivers, upgrade to the emSigner version 3.3 by following steps given under point-B below. The emSigner version 3.3 is backward compatible to support the existing tokens (USB dongles).&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;B. Users with newly issued tokens:&lt;/b&gt; The users who have been issued a new token (USB Dongle) on or after 21-Sep-2026, either due to issuance of new certificate and dongle, or renewal of certificate in a new dongle, shall have to upgrade to version 3.3 of emSigner by following below steps:&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;Step-1.&lt;/b&gt;Please ensure that your system – desktop / laptop / AIO which on which the DSC is used for the GST System, meets the following minimum system requirements:&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;1.1 Operating system and hardware&lt;/b&gt;&lt;/p&gt; 
+&lt;table border="1" cellpadding="5" cellspacing="0"&gt; 
+&lt;tr&gt; &lt;th&gt;&lt;b&gt;Item&lt;/b&gt;&lt;/th&gt; 
+&lt;th&gt;&lt;b&gt;Requirement&lt;/b&gt;&lt;/th&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; 
+&lt;td&gt;Operating system&lt;/td&gt; 
+&lt;td&gt;Windows 10 or 11 (64-bit); Linux (Ubuntu 18 and above); macOS (10.6 and above)&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; 
+&lt;td&gt;System type&lt;/td&gt; 
+&lt;td&gt;64-bit operating system&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; 
+&lt;td&gt;Installed RAM&lt;/td&gt; 
+&lt;td&gt;8 GB and above&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; 
+&lt;td&gt;Storage&lt;/td&gt; 
+&lt;td&gt;64 GB and above&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;/table&gt;&lt;br&gt;
+&lt;p&gt;&lt;b&gt;1.2 Java&lt;/b&gt;&lt;/p&gt; 
+&lt;table border="1" cellpadding="5" cellspacing="0"&gt; 
+&lt;tr&gt; &lt;th&gt;&lt;b&gt;Item&lt;/b&gt;&lt;/th&gt; 
+&lt;th&gt;&lt;b&gt;Requirement&lt;/b&gt;&lt;/th&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; &lt;td&gt;Java runtime&lt;/td&gt; 
+&lt;td&gt;Java 1.8 - OpenJDK or Oracle&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; 
+&lt;td&gt;Availability&lt;/td&gt; 
+&lt;td&gt;Java must be pre-installed; it is not bundled with the installer&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; &lt;td&gt;Higher versions&lt;/td&gt; 
+&lt;td&gt;Java 9 and above are not supported&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;/table&gt;&lt;br&gt;
+&lt;p&gt;&lt;b&gt;1.3 Browser&lt;/b&gt;&lt;/p&gt; 
+&lt;table border="1" cellpadding="5" cellspacing="0"&gt; 
+&lt;tr&gt; &lt;th&gt;&lt;b&gt;Browser&lt;/b&gt;&lt;/th&gt; 
+&lt;th&gt;&lt;b&gt;Supported version&lt;/b&gt;&lt;/th&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; 
+&lt;td&gt;Internet Explorer&lt;/td&gt; 
+&lt;td&gt;10.0 and above&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; 
+&lt;td&gt;Firefox&lt;/td&gt; 
+&lt;td&gt;6.0 and above&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; 
+&lt;td&gt;Chrome&lt;/td&gt; 
+&lt;td&gt;16.0 and above&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; 
+&lt;td&gt;Safari&lt;/td&gt; 
+&lt;td&gt;6.0 and above&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; 
+&lt;td&gt;Opera&lt;/td&gt; 
+&lt;td&gt;12.1 and above&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;tr&gt; 
+&lt;td&gt;Microsoft Edge&lt;/td&gt; 
+&lt;td&gt;Since first version&lt;/td&gt; 
+&lt;/tr&gt; 
+&lt;/table&gt;&lt;br&gt;
+&lt;p&gt;&lt;b&gt;Step-2.&lt;/b&gt;Download &amp; install the version 3.3 of emSigner from the GST Portal by navigating to &lt;a href="https://www.gst.gov.in/help/docsigner" target="blank"&gt;https://www.gst.gov.in/help/docsigner&lt;/a&gt;-the older versions of emSigner will not work for such new DSC dongles issued from 21 September 2026 onwards.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;C. Validity and future renewal:&lt;/b&gt; Under CCA’s advisory, DSCs downloaded onto FIPS 140-2 dongles on or before 21 September 2026 can continue to be used until the DSC expires. That date does not automatically invalidate existing DSCs. Subsequent renewal or fresh issuance generally requires a FIPS 140-3 dongle, subject to CCA’s specified exceptions. The CCA migration advisory may be referred for more details on this aspect by navigating to &lt;a href="https://cca.gov.in/sites/files/pdf/news/Advisory_on_Migration_from_FIPS_140-
+2_to_FIPS_140-3.pdf" target="blank"&gt;https://cca.gov.in/sites/files/pdf/news/Advisory_on_Migration_from_FIPS_140-
+2_to_FIPS_140-3.pdf&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Please create a ticket on the GST Helpdesk if you need any assistance while upgrading to the emSigner version 3.3 and our teams shall get in touch for resolution.&lt;/p&gt;&lt;br&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description></item><item><title>Advisory on Keeping on Hold the Proposed e-Way Bill Enhancements</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>668</guid><description>&lt;p&gt;GSTN had earlier issued advisories dated 9th June 2026 and 17th June 2026 regarding certain proposed enhancements to the e-Way Bill system, with the scheduled date of implementation as 1st August 2026. Detailed FAQs relating to these enhancements were also issued on 2nd July 2026.&lt;/p&gt;
+
+&lt;p&gt;It is hereby informed that the implementation of the above-mentioned enhancements has been kept on hold until further notice&lt;/p&gt;
+
+&lt;p&gt;Accordingly, all stakeholders are advised that no changes are required to be implemented in the production environment pursuant to the aforesaid advisories until further communication.&lt;/p&gt;
+
+&lt;p&gt;All related advisories, along with the  FAQs issued, shall also be withdrawn from the GST Portal.&lt;/p&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description></item><item><title>Filing of Annexure-B for Refund Applications involving Accumulated ITC using the offline utility in GST portal</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>660</guid><description>
+&lt;p&gt; 	Until now, while filing refund applications under specific categories involving accumulated Input Tax Credit (ITC), taxpayers were uploading Annexure-B in a PDF format, in terms of extant guidelines. In order to further automate the refund filing process and
+enable system-based verification of invoices and documents, a standardized Annexure-B Offline Utility has now been deployed on the portal. In order to bring uniformity, taxpayers are required to furnish Annexure-B through this prescribed utility going forward.&lt;/p&gt;
+ 
+&lt;p&gt;Taxpayers are advised to carefully note the following instructions while filing refund applications under the below mentioned refund categories where refund is claimed on account of accumulated Input Tax Credit (ITC).&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;1. Introduction of Annexure-B in Offline Utility for following categories&lt;/b&gt;
+&lt;p&gt;Annexure-B is required to be furnished through an &lt;b&gt;offline utility&lt;/b&gt; for the following refund categories:&lt;/p&gt;
+&lt;ul&gt; •	Exports of Goods/Services &lt;b&gt;without payment of tax&lt;/b&gt; (accumulated ITC) (&lt;i&gt;excluding electricity&lt;/i&gt;)&lt;/ul&gt; 
+&lt;ul&gt; •	Supplies made to &lt;b&gt;SEZ Unit/SEZ Developer without payment of tax&lt;/b&gt;&lt;/ul&gt;
+&lt;ul&gt; •	ITC accumulated due to &lt;b&gt;Inverted Tax Structure &lt;/b&gt;[Clause (ii) of first proviso to section 54(3)]&lt;/ul&gt;
+&lt;ul&gt; •	&lt;b&gt;Export of Electricity without payment of tax&lt;/b&gt; (accumulated ITC)&lt;/ul&gt;
+&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;2. Annexure-B Offline Utility&lt;/b&gt;
+&lt;p&gt;		An offline utility in Excel format has been introduced to enable taxpayers to enter invoice-wise details of inward supplies for which refund is claimed. The details in the offline utility are required to be reported HSN/SAC-wise, by segregating invoices into separate line items based on distinct HSN/SAC codes and categories of input supplies (Inputs, Input Services, Capital Goods), wherever applicable.&lt;/p&gt;
+&lt;p&gt; 	Further, all other columns in the utility must be filled specifically with respect to the HSN/SAC code and category of input supply reported in that line item, including the corresponding taxable value, tax amount, and whether such ITC is blocked under section
+17(5) of the CGST Act or otherwise. A maximum of 10,000 entries can be made in one offline utility file. If there are more than 10,000 entries, the user should use multiple offline utility files to enter the data.&lt;/p&gt;
+&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;3. Structure of Annexure-B Offline Utility&lt;/b&gt;
+&lt;p&gt;The utility contains the following two tables:&lt;/p&gt;
+&lt;ul&gt;•	&lt;b&gt; Table 1 – Reversal Details&lt;/b&gt;&lt;/ul&gt;
+&lt;ul&gt;•	&lt;b&gt;Table 2 – HSN/SAC-wise Inward Invoice Details&lt;/b&gt; for which ITC has been claimed in GSTR-3B&lt;/ul&gt;
+&lt;/p&gt;
+ 
+ 
+&lt;p&gt;&lt;b&gt;4. Reporting of Invoices with Multiple Categories / HSN-SAC Codes&lt;/b&gt;
+&lt;p&gt;In cases where a single invoice includes: Multiple categories of supplies such as Inputs, Input Services, and Capital Goods, and/or Multiple HSN/SAC codes&lt;/p&gt;
+&lt;ul&gt;•	Taxpayers are required to split the invoice into separate line items in the offline utility.&lt;/ul&gt;
+&lt;ul&gt;•	Each line item must represent only one category of input supply mapped to one HSN/SAC code.&lt;/ul&gt;
+&lt;ul&gt;•   Invoice value and tax amounts must be proportionately distributed across such line items.&lt;/ul&gt;
+&lt;p&gt;A specific note has been added in the Read Me section (Point 6) of the utility for taxpayer guidance. Users are requested to read these instructions clearly before entering the data in the utility to avoid validation errors.&lt;/p&gt;
+&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;5. Duplicate Document Validation&lt;/b&gt;
+&lt;p&gt;(Validation is applied separately for each type of inward supply and each document type):&lt;/p&gt;
+&lt;ul&gt;•	Supplier GSTIN &lt;/ul&gt;
+&lt;ul&gt; •	Invoice Number&lt;/ul&gt;
+&lt;ul&gt; •	Invoice Date&lt;/ul&gt;
+&lt;ul&gt;•	Category of Input Supply &lt;/ul&gt;
+&lt;ul&gt; •	HSN/SAC&lt;/ul&gt;
+&lt;p&gt;For the same invoice, where the category of input supply and HSN/SAC are identical, only one line item should be reported.&lt;/p&gt;
+&lt;p&gt;Multiple entries under identical parameters will not be accepted.&lt;/p&gt;
+&lt;/p&gt;
+ 
+ 
+&lt;p&gt;&lt;b&gt;6. Reporting of ITC Reversals&lt;/b&gt;
+&lt;p&gt;Taxpayers are required to correctly report ITC reversals as applicable:&lt;/p&gt;
+&lt;ul&gt;•	Reversals made under Rules 38, 42, 43 of the CGST Rules and section 17(5) shall be reported as per the corresponding month’s GSTR-3B.&lt;/ul&gt;
+&lt;ul&gt;•	Other ITC reversals reflected in Table 4(B)(2) of GSTR-3B shall also be reported accordingly.&lt;/ul&gt;
+&lt;ul&gt;•	In cases where multiple offline utility files are used, reversal amounts shall be entered only in the final utility file, with all previous utility files reflecting reversal amounts as zero. The system recalculates the consolidated Net ITC after upload of all JSON files. Taxpayers are advised to review the consolidated summary carefully prior to submission.&lt;/ul&gt;
+&lt;/p&gt;
+ 
+&lt;p&gt;&lt;b&gt;7. Uploading Annexure-B JSON File&lt;/b&gt;
+&lt;p&gt;Upon generation of the Annexure-B JSON file, the taxpayer shall upload the same on the RFD-01 screen by clicking on the hyperlink “Click to upload the Statement of invoices (Unutilized ITC)” and proceed further for validation.&lt;/p&gt;
+&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;8. Post-Upload Validation and Reports&lt;/b&gt;
+&lt;ul&gt;•	Uploaded invoices shall be &lt;b&gt;validated with GSTR-2B.&lt;/b&gt;&lt;/ul&gt;
+&lt;ul&gt;•	Where validation against GSTR-2B is performed,&lt;b&gt; results shall be displayed in the Valid documents sheet,&lt;/b&gt; indicating whether the invoices are present in GSTR-2B or not.&lt;/ul&gt;
+&lt;ul&gt;•	In respect of invoices pertaining to GSTR-2B periods up to October 2024 or earlier, the system will not carry out validation with GSTR-2B data. However, taxpayers will be allowed to enter details of such invoices in the utility and upload on the portal. In such cases, the system will display a generic message indicating that the invoices are not validated, however, these invoices will be part of the validated documents. This is an expected system behavior and shall not be treated as an error. Taxpayers may proceed with filing the refund application in such scenarios.&lt;/ul&gt;
+&lt;ul&gt;•	Any mismatches or validation failures in invoices pertaining to November 2024 or later period, shall be reflected in an &lt;b&gt;Invalid documents Report.&lt;/b&gt;&lt;/ul&gt;
+&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;9. Following details may be noted in respect of the Annexure B offline utility, namely :&lt;/b&gt;
+&lt;ul&gt;•	Copy-paste functionality has been enabled for dropdown values in the offline utility. While using this feature, users must ensure that the value that user if copying and pasting must match with the exact dropdown value. Any deviation, including leading or trailing spaces, may result in validation errors. Additionally, users should not paste data into any frozen/protected fields, as this may lead to processing or validation issues.&lt;/ul&gt;
+&lt;ul&gt;•	Before using the newly downloaded utility, users should ensure that any previous version of the Annexure B Offline Utility is completely closed. Keeping an older version open simultaneously may cause issues with the enhanced copy-paste functionality.&lt;/ul&gt;
+&lt;ul&gt;•	Users are advised to avoid using unnecessary spaces while entering or copy-pasting data (for example, extra spaces after supplier name or in other fields), as such inconsistencies may result in errors during JSON generation or upload.&lt;/ul&gt;
+&lt;ul&gt;•	Users are requested to ensure that no changes are made directly to the JSON file after it has been generated. In case any modifications are required, the same should be made in the offline utility, followed by revalidation and generation of a fresh JSON file for upload. Further, the name of the JSON file should not be altered after creation, as this may lead to upload issues.&lt;/ul&gt;
+&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;10. Line-Item Upload Limit in offline utility uploaded with Refund Applications&lt;/b&gt;
+&lt;p&gt;Present system functionality allows taxpayers to enter up to 10,000 line items in one offline utility file and upload up to 25 such files, i. e. a total of 2,50,000 line items can be entered in a single refund application. In cases where the number of line items exceeds this limit, taxpayers &lt;b&gt;should&lt;/b&gt; upload up to 2,50,000 line items through the offline utility, and the remaining invoices can be submitted as supporting documents after converting them into PDF format. Approaches to support higher-volume data ingestion are being evaluated and will be implemented in upcoming enhancements.&lt;/p&gt;
+&lt;p&gt;Taxpayers are requested to ensure accurate reporting in the offline utility to facilitate&lt;b&gt; smooth and timely processing of refund applications.&lt;/b&gt; A detailed user manual along with screenshots explaining the process will be shared shortly. &lt;/p&gt;
+&lt;/p&gt;
+ 
+Thanks, &lt;br&gt;
+Team GSTN</description></item><item><title>Introduction of IMS Offline Tool</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>658</guid><description>
+&lt;p&gt;The Invoice Management System (IMS) was introduced on the GST portal from the October 2024 tax period enabling the taxpayers to take actions on invoices uploaded by their suppliers through GSTR-1, GSTR-1A, or IFF, including accepting, rejecting, or keeping such records pending in the system.&lt;/p&gt;
+&lt;p&gt;To continuously enhance the taxpayer convenience and facilitate ease of compliance, an IMS Offline Tool has now been introduced in the GST system. The said offline tool is based on MS excel making it easy to use by the taxpayers and it enables them to undertake actions on both individual as well as bulk invoices in an efficient manner. &lt;/p&gt;
+&lt;p&gt;For detailed advisory on the IMS offline tool kindly click on the &lt;a href="https://tutorial.gst.gov.in/downloads/news/advisory_on_ims_offline_tool_23rd_april_2026.pdf"&gt;link&lt;/a&gt;.&lt;/p&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description></item><item><title>Advisory on Re-Computation of Interest under Table 5.1 of GSTR-3B</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>657</guid><description>
+&lt;p&gt;Please click on the link below to access the detailed advisory for taxpayers wherein the system-calculated interest for the February 2026 period which has been wrongly calculated and auto-populated in the March 2026 GSTR-3B. The advisory elaborates the process that needs to be followed by taxpayer for correct calculation of the interest.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/advisory_on_interest_calculator_6th_march_2026.pdf"&gt; Link for the attached pdf &lt;/a&gt;&lt;/p&gt;
+
+Thanks, &lt;br&gt;
+Team GSTN</description></item><item><title>Advisory regarding confirmation of “Tax Liability Breakup, As Applicable” in GSTR-3B-reg</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>653</guid><description>&lt;ul&gt;&lt;p&gt;&lt;p&gt;1. &amp;nbsp; In terms of the provisions of Section 50 of the Central Goods and Services Tax (CGST) Act, 2017, interest is payable where the tax liability pertaining to a previous tax period is discharged in a subsequent tax period. Accordingly, the tab “Tax Liability Breakup, As Applicable” in Form GSTR-3B is meant to capture the tax liability relating to supplies of previous tax periods which are being reported and discharged in the current tax period.&lt;/p&gt;
+
+&lt;p&gt;2. &amp;nbsp; From the February 2026 tax period onwards, the GST Portal auto-populates the “Tax Liability Breakup, As Applicable” in GSTR-3B on the basis of the document dates of supplies reported in GSTR-1 / GSTR-1A / IFF, where such supplies pertain to any previous tax period but the corresponding tax liability is being discharged in the current period’s GSTR-3B.&lt;/p&gt;
+
+&lt;p&gt;3. &amp;nbsp; Accordingly, from the February 2026 tax period, after offsetting the liability in GSTR-3B, taxpayers are required to click on the “Tax Liability Breakup, As Applicable” tab available on the payment page and confirm the breakup of tax liability by clicking the “SAVE” button or edit the same, if required.&lt;/p&gt;
+
+&lt;p&gt;4. &amp;nbsp; Once the breakup of tax liability is confirmed and saved, the taxpayer will be able to proceed with filing Form GSTR-3B using EVC or DSC.&lt;/p&gt;
+
+&lt;p&gt;5. &amp;nbsp; Feedback has been received that this confirmation should be mandatory only in cases where supplies pertaining to previous tax periods have been reported in the current tax period. However, the confirmation is presently being required in all cases, including where the liability relates only to the current tax period. The feedback is acknowledged by GSTN and the same is under resolution.&lt;/p&gt;
+
+&lt;p&gt;6. &amp;nbsp; Meanwhile, taxpayers are requested to kindly open the “Tax Liability Breakup, As Applicable” tab on the payment page and click “SAVE” within the tab for filing during the current reform cycle. Thereafter, filing of Form GSTR-3B can be completed normally.&lt;/p&gt; &lt;/p&gt;&lt;/ul&gt;
+
+&lt;p&gt;Taxpayers are requested to kindly follow the above interim procedure till the issue is resolved on the portal.&lt;/p&gt;
+
+
+Thanks, &lt;br&gt;
+Team GSTN</description></item><item><title>Advisory on the Payment of pre-deposit while filing of appeal before First Appellate authority</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>652</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the Advisory on the Payment of pre-deposit while filing of appeal before First Appellate authority.&lt;/p&gt;&lt;/ul&gt;
+&lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/final_advisory_for_payment_of_pre_deposit_through_drc_03.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/final_advisory_for_payment_of_pre_deposit_through_drc_03.pdf&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
+
+
+
+Thanks, &lt;br&gt;
+Team GSTN</description></item><item><title>Facility for Withdrawal from Rule 14A</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>650</guid><description>
+ 
+&lt;p&gt;GSTN has enabled a new online facility for eligible taxpayers to apply for withdrawal from the option availed under Rule 14A of the CGST Rules by filing Form GST REG-32 on the GST Portal.&lt;/p&gt;
+ 
+ 
+&lt;p&gt;1. Who can apply&lt;br&gt;
+&lt;ul&gt;• Active Taxpayers who are registered under Rule 14A, may apply for OPT OUT in accordance with the provisions of the law.&lt;/ul&gt; 
+&lt;/p&gt;
+ 
+&lt;p&gt;2. How to apply on the GST Portal&lt;br&gt;
+&lt;ul&gt;• After login, navigate to:&lt;br&gt;
+Services -&gt; Registration -&gt; Application for Withdrawal from Rule 14A &lt;br&gt;
+The link will be visible only if the taxpayer is registered under Rule 14A and is active.&lt;/ul&gt;
+&lt;ul&gt;• The field “Option for registration under Rule 14A” will be selected as “No” by default.&lt;/ul&gt; 
+&lt;ul&gt;• Enter “Reason for withdrawal from Rule 14A”.&lt;/ul&gt;
+&lt;ul&gt;• Proceed to Aadhaar Authentication tab for Aadhaar Authentication of Primary Authorised Signatory and one Promoter/Partner. &lt;/ul&gt;
+&lt;/p&gt; 
+ 
+&lt;p&gt;3. Key pre-conditions&lt;br&gt;
+&lt;ul&gt;• The registered person shall not be allowed to file Form GST REG-32 unless he has furnished,&lt;/ul&gt;
+(a) returns for a period of minimum three months, if Form GST REG-32 is filed before 1st April, 2026;&lt;/br&gt;
+(b) returns for a period of minimum one tax period, if Form GST REG-32 is filed on or after 1st April, 2026; and&lt;/br&gt;
+(c) all the returns due for the period from the effective date of registration till the date of filing of Form GST REG-32.
+&lt;/p&gt;
+ 
+ 
+&lt;p&gt;4. Aadhaar authentication &lt;br&gt;
+&lt;ul&gt;• Based on data analysis, the taxpayer will have to undergo either OTP based Aadhaar authentication or Biometric based Aadhaar Authentication. &lt;/ul&gt; 
+&lt;ul&gt;• Authentication is required for:
+&lt;ul&gt;oPrimary Authorised Signatory (mandatory), and&lt;/ul&gt;
+&lt;ul&gt;oAt least one Promoter/Partner (where applicable).&lt;/ul&gt;
+&lt;/ul&gt;
+&lt;ul&gt;• ARN will be generated only after successful Aadhaar authentication.&lt;/ul&gt;
+&lt;/p&gt;
+ 
+ 
+&lt;p&gt;5. Important timelines&lt;br&gt;
+&lt;ul&gt;• Draft application must be submitted within 15 days of creation.&lt;/ul&gt;
+&lt;ul&gt;• Aadhaar/Biometric authentication must be completed within 15 days from submission.&lt;/ul&gt;
+&lt;ul&gt;• If authentication is not completed within the prescribed time, ARN will not be generated.&lt;/ul&gt;
+&lt;/p&gt;
+ 
+ 
+&lt;p&gt;6. Restrictions during processing&lt;br&gt;
+&lt;ul&gt;• While Form GST REG-32 is pending after submission, Taxpayer cannot file Core amendment, non-core amendment and Self-cancellation application. &lt;/ul&gt;
+ 
+&lt;p&gt;7. Post-Sanction of Opt-Out&lt;br&gt;
+&lt;ul&gt;• The taxpayer who has received an order in Form GST REG-33 allowing withdrawal shall be able to furnish the details of output tax liability on supply of goods or services or both made to registered persons, exceeding the output tax liability of Rs.2.5 lakhs, from the first day of succeeding month in which the said order has been issued.&lt;/ul&gt;
+&lt;/p&gt;
+ 
+ 
+Thanks, &lt;br&gt;
+Team GSTN</description></item><item><title>Advisory on Interest Collection and Related Enhancements in GSTR-3B</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>647</guid><description>
+
+&lt;p&gt;It is hereby informed that from January-2026 period onwards, few enhancements have been made in filing of GSTR-3B. For detailed advisory, kindly click on the link given below:&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/final_advisory_on_interest_calculator.pdf" target="blank"&gt;https://https://tutorial.gst.gov.in/downloads/news/final_advisory_on_interest_calculator.pdf&lt;/a&gt;&lt;/p&gt;
+
+ 
+Thanking you , &lt;br&gt;
+Team GSTN</description></item><item><title>Advisory on RSP-Based Valuation of Notified Tobacco Goods under GST</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><guid>646</guid><description>&lt;p&gt;An advisory on reporting of taxable value and tax liability under RSP-based valuation in e-Invoice, e-Way Bill and GSTR-1 / GSTR-1A / IFF has been issued for the information and guidance of taxpayers. The advisory may be accessed through the link provided below.&lt;/p&gt;
+ 
+&lt;a href="https://tutorial.gst.gov.in/downloads/news/advisory_on_rsp_based_valuation_gstr-1_final_version.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/advisory_on_rsp_based_valuation_gstr-1_final_version.pdf&lt;/a&gt; &lt;br&gt; &lt;br&gt;
+
+
+
+Thanks, &lt;br&gt;
+Team GSTN</description></item></channel></rss>
