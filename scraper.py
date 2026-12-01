@@ -1,4 +1,4 @@
-import sys, json
+import sys, json, time
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from xml.etree.ElementTree import Element, SubElement, ElementTree
@@ -6,10 +6,12 @@ from playwright.sync_api import sync_playwright
 
 BASE = "https://services.gst.gov.in"
 PAGE = BASE + "/services/advisory/advisoryandreleases"
+YEAR = datetime.now(timezone.utc).year
+API = BASE + "/master/advisories/updated/" + str(YEAR)
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
-captured = {}   # url -> parsed JSON
+captured = {}
 
 def on_response(r):
     if "json" in r.headers.get("content-type", "") and r.url.startswith(BASE + "/master/"):
@@ -23,29 +25,48 @@ with sync_playwright() as p:
     ctx = browser.new_context(user_agent=UA, locale="en-IN")
     page = ctx.new_page()
     page.on("response", on_response)
-    page.goto(PAGE, wait_until="domcontentloaded", timeout=60000)
-    page.wait_for_timeout(8000)
-    # The page may have separate tabs (e.g. Advisories / Releases / News); open each
-    for label in ["Advisories", "Releases", "News"]:
+
+    for attempt in range(1, 4):
         try:
-            loc = page.get_by_text(label, exact=True)
-            if loc.count():
-                loc.first.click(timeout=3000)
-                page.wait_for_timeout(4000)
+            page.goto(PAGE, wait_until="domcontentloaded", timeout=90000)
+            page.wait_for_timeout(10000)
+        except Exception as e:
+            print("Attempt", attempt, "page error:", e)
+        if captured:
+            break
+        print("Attempt", attempt, "captured nothing, retrying...")
+        time.sleep(5)
+
+    if not captured:
+        try:
+            resp = ctx.request.get(
+                API,
+                headers={"Referer": PAGE, "Accept": "application/json"},
+                timeout=60000,
+            )
+            print("Fallback request status:", resp.status)
+            if resp.ok:
+                captured[API] = resp.json()
+        except Exception as e:
+            print("Fallback error:", e)
+
+    if not captured:
+        try:
+            print("Page title:", page.title())
         except Exception:
             pass
+
     browser.close()
 
 print("Data responses captured:", len(captured))
-for url, data in captured.items():
+for url in captured:
     print("URL:", url)
-    print("  Sample:", json.dumps(data, ensure_ascii=False)[:600])
 
 TITLE_KEYS = ("title", "subject", "name", "heading", "advisorytitle")
-DATE_KEYS  = ("date", "pubdate", "updateddate", "releasedate", "advisorydate", "createddate")
+DATE_KEYS = ("date", "pubdate", "updateddate", "releasedate", "advisorydate", "createddate")
 LINK_KEYS = ("linkurl", "url", "link", "path", "href", "pdfurl", "filepath")
-DESC_KEYS  = ("description", "desc", "content", "summary", "details")
-ID_KEYS    = ("id", "advisoryid", "code", "newsid")
+DESC_KEYS = ("description", "desc", "content", "summary", "details")
+ID_KEYS = ("id", "advisoryid", "code", "newsid")
 
 def find_lists(data):
     out = []
@@ -69,10 +90,10 @@ def pick(rec, keys):
 def parse_date(s):
     if not s:
         return None
-    if s.isdigit() and len(s) >= 12:                      # epoch milliseconds
+    if s.isdigit() and len(s) >= 12:
         return datetime.fromtimestamp(int(s) / 1000, tz=timezone.utc)
     for f in ("%Y-%m-%dT%H:%M:%S.%fZ", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d",
-             "%m/%d/%Y", "%m-%d-%Y", "%d %b %Y", "%d-%b-%Y", "%b %d, %Y", "%d %B %Y"):
+              "%m/%d/%Y", "%m-%d-%Y", "%d %b %Y", "%d-%b-%Y", "%b %d, %Y", "%d %B %Y"):
         try:
             return datetime.strptime(s.strip(), f).replace(tzinfo=timezone.utc)
         except ValueError:
@@ -105,12 +126,8 @@ for data in captured.values():
 
 items.sort(key=lambda x: x["date"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
 
-for data in captured.values():
-    for lst in find_lists(data):
-        print("Fields:", list(lst[0].keys()))
-        print("First record:", {k: v for k, v in lst[0].items() if k != "content"})
-
 print("Items found:", len(items))
+
 if not items:
     print("ERROR: no items found, keeping the existing feed.xml")
     sys.exit(1)
