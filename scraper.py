@@ -72,7 +72,7 @@ def parse_date(s):
     if s.isdigit() and len(s) >= 12:                      # epoch milliseconds
         return datetime.fromtimestamp(int(s) / 1000, tz=timezone.utc)
     for f in ("%Y-%m-%dT%H:%M:%S.%fZ", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d",
-             "%m/%d/%Y", "%d/%m/%Y", "%d-%m-%Y", "%d %b %Y", "%d-%b-%Y", "%b %d, %Y", "%d %B %Y"):
+             "%m/%d/%Y", "%m-%d-%Y", "%d %b %Y", "%d-%b-%Y", "%b %d, %Y", "%d %B %Y"):
         try:
             return datetime.strptime(s.strip(), f).replace(tzinfo=timezone.utc)
         except ValueError:
