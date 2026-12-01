@@ -89,6 +89,8 @@ for data in captured.values():
             link = pick(rec, LINK_KEYS)
             if link.startswith("/"):
                 link = BASE + link
+                        if not link and pick(rec, ID_KEYS).isdigit():
+                link = "https://www.gst.gov.in/newsandupdates/read/" + pick(rec, ID_KEYS)
             link = link or PAGE
             guid = pick(rec, ID_KEYS) or (link + "#" + title)
             if guid in seen:
@@ -101,6 +103,10 @@ for data in captured.values():
             })
 
 items.sort(key=lambda x: x["date"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
+for data in captured.values():
+    for lst in find_lists(data):
+        print("Fields:", list(lst[0].keys()))
+        print("First record:", {k: v for k, v in lst[0].items() if k != "content"})
 print("Items found:", len(items))
 
 if not items:
