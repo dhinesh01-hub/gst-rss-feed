@@ -22,7 +22,7 @@ jobs:
       - run: playwright install --with-deps chromium
 
       - name: Build feed
-        run: python scraper.py     # change scraper.py to your script's file name
+        run: scraper.py     # change scraper.py to your script's file name
 
       - name: Save feed.xml to the repo
         run: |
