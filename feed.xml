@@ -1,5 +1,65 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>GST Advisories &amp; Releases</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><description>Auto-generated GST advisories, releases and news</description><item><title>Gross and Net GST revenue collections for the month of November, 2026</title><link>https://www.gst.gov.in/newsandupdates/read/692</link><guid>692</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of November, 2026.&lt;/p&gt;&lt;/ul&gt;
+<rss version="2.0"><channel><title>GST Advisories &amp; Releases</title><link>https://services.gst.gov.in/services/advisory/advisoryandreleases</link><description>Auto-generated GST advisories, releases and news</description><item><title>Advisory on amendment of Principal Place of Business for Taxpayers registered under Rule 14A, 2026</title><link>https://www.gst.gov.in/newsandupdates/read/694</link><guid>694</guid><description>&lt;ul&gt;&lt;p&gt;In accordance with Rule 19 of the CGST Rules, 2017, the GST Portal has introduced changes to the process for amendment of the Principal Place of Business (PPoB) for taxpayers registered under Rule 14A and who have not opted out of the said provision.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;How to apply for amendment of Principal Place of Business?&lt;/strong&gt;&lt;/p&gt;
+ 
+&lt;ol&gt;
+    &lt;li&gt;
+        Login to the GST Portal and click the &lt;strong&gt;Services &amp;gt; Registration &amp;gt; Amendment of Registration Core Fields&lt;/strong&gt; link.
+    &lt;/li&gt;
+ 
+    &lt;li&gt;
+        In the form displayed, select the Principal Place of Business tab and make the necessary amendments.
+    &lt;/li&gt;
+ 
+    &lt;li&gt;
+        Now, navigate to the OTP Verification tab and select Promoters/Partners and Primary Authorised Signatory(PAS) for OTP verification.
+    &lt;/li&gt;
+ 
+    &lt;li&gt;
+        Submit the Amendment application by signing with EVC/DSC.
+    &lt;/li&gt;
+ 
+    &lt;li&gt;
+        The amendment application will be validated by the System.
+    &lt;/li&gt;
+ 
+    &lt;li&gt;
+        Post successful validation, the selected Promoter/Partner and PAS must complete OTP verification within 3 days from the date of submission of the application, through the pre-login navigation: &lt;strong&gt;Services &amp;gt; Registration &amp;gt; OTP Verification for GSTIN.&lt;/strong&gt;
+    &lt;/li&gt;
+ 
+    &lt;li&gt;
+        Upon successful OTP verification, the amendment application will be deemed approved by the system. In case of failure to complete OTP verification, ARN will not be generated.
+    &lt;/li&gt;
+&lt;/ol&gt;
+ 
+&lt;p&gt;
+For further assistance, taxpayers may refer to the FAQs and Help section available on the GST Portal.
+&lt;/p&gt;
+
+Thanking you, &lt;br&gt;
+Team GSTN</description><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Advisory on Application for Cancellation of Registration, 2026</title><link>https://www.gst.gov.in/newsandupdates/read/693</link><guid>693</guid><description>
+&lt;p&gt;
+The GST Portal has enabled electronic processing of applications for cancellation of registration for the taxpayers, irrespective of their output tax liability, subject to fulfilment of the prescribed conditions under Rule 20 of the Central Goods and Services Tax Rules, 2017. The cancellation shall take effect from the date requested by the taxpayer, subject to applicable provisions and system validations.
+&lt;/p&gt;
+&lt;p&gt;Taxpayers intending to apply for cancellation of registration are advised to ensure the following:&lt;/p&gt;
+&lt;ol&gt;
+    &lt;li&gt;The application for cancellation is filed within 30 days of the occurrence of the event warranting cancellation.&lt;/li&gt;
+    &lt;li&gt;All pending returns, including statement in FORM GST CMP-08, wherever applicable, are duly furnished.&lt;/li&gt;
+    &lt;li&gt;The tax, interest, fee or penalty or any other amount which is liable to be paid, has been paid.&lt;/li&gt;
+    &lt;li&gt;Relevant invoice-wise details of stock and capital goods, on which input tax credit is required to be reversed or tax is payable, may be furnished through the &lt;strong&gt;‘Invoice-wise Details’&lt;/strong&gt; hyperlink available on the portal.&lt;/li&gt;
+    &lt;li&gt;Any returns falling due after submission of the cancellation application and up to the effective date of cancellation must be furnished within their respective due dates.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;
+Applications satisfying the prescribed conditions and system validations will be processed electronically. Where the pending returns have not been furnished within the time specified, the applications will be referred to the proper officer for examination and necessary action.
+&lt;/p&gt;
+&lt;p&gt;
+Taxpayers are advised to comply with the above requirements to facilitate smooth and timely processing of their cancellation applications.
+&lt;/p&gt;
+
+ 
+Thanking you, &lt;br&gt;
+Team GSTN</description><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Gross and Net GST revenue collections for the month of November, 2026</title><link>https://www.gst.gov.in/newsandupdates/read/692</link><guid>692</guid><description>&lt;ul&gt;&lt;p&gt;Please click on the link below to view the gross and net GST revenue collections for the month of November, 2026.&lt;/p&gt;&lt;/ul&gt;
 &lt;ul&gt;&lt;p&gt;&lt;a href="https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_nov_2026_for_publishing.pdf" target="blank"&gt;https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_nov_2026_for_publishing.pdf
 &lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;
 
